@@ -32,6 +32,15 @@ Group-Paper-Reading-List
 
 - 人类的行为比机器人更多促成真假消息传递的差异。
 
+【第四周----2021.11.1 黄妮朵】
+* Antonio Lima, Luca Rossi, Mirco Musolesi. "Coding Together at Large Scale: GitHub as a Collaborative Social Network."
+
+这篇文献关注GitHub这一以聚焦于在线合作与大规模代码托管的特殊在线社交网络，从GitHub Archive的数据出发，从不同角度分析了GitHub上的用户行为特征。据文献的内容，是第一篇对GitHub做大规模数据分析的文献。
+- 绘制了用户关注关系图、用户代码仓合作关系图、关注事件关系图与拉取事件生成树。在所绘制的图中，二八定律普遍适用。
+- 关注激发用户在网站上行为活跃度的隐性激励因素。关注者数量与合作代码仓数量对用户的活跃有一定的激励作用。
+- 关注GH网站上活跃用户群的地理分布特征
+值得注意的是，该文献的数据集来自GHArchive，其中是GH网站上所有event的完整记录，由此，计入数据集中的user与repo均是在考虑时间范围内曾有过活动记录的或对网站上其他用户的行为产生影响的，如此，可以自然而然忽略考虑时间范围内的“沉寂数据”。
+
 
 【第五周----2021.11.06 高敏】
 * Cunha T, Jurgens D, Tan C, et al. Are all successful communities alike? Characterizing and predicting the success of online communities[C]//The World Wide Web Conference. 2019: 318-328.
