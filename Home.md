@@ -72,3 +72,7 @@ Group-Paper-Reading-List
 - 大众标注的结果跟专家评审的结果一致性较好，但内部的结果一致性不高
 - 大众倾向于搜索引擎返回的前几个链接，基本为可靠的信息来源
 - 标注者的政治背景和年龄对其辨别信息到能力有一定的影响。
+
+【第八周----2021.11.29 黄妮朵】
+
+- Meeyoung Cha, Haewoon Kwak, Pablo Rodriguez, Yong-Yeol Ahn, and Sue Moon. 2007. I tube, you tube, everybody tubes: analyzing the world's largest user generated content video system. 
