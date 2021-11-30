@@ -75,4 +75,7 @@ Group-Paper-Reading-List
 
 【第八周----2021.11.29 黄妮朵】
 
-- Meeyoung Cha, Haewoon Kwak, Pablo Rodriguez, Yong-Yeol Ahn, and Sue Moon. 2007. I tube, you tube, everybody tubes: analyzing the world's largest user generated content video system. 
+- Meeyoung Cha, Haewoon Kwak, Pablo Rodriguez, Yong-Yeol Ahn, and Sue Moon. 2007. I tube, you tube, everybody tubes: analyzing the world's largest user generated content video system.
+
+该论文以世界上最大的UGC VoD网站Youtube入手，着眼于对比UGC模式下的VoD系统相对于传统的VoD系统的升级之处，重点展开了对于UGC模式下流行度统计特征与其演变规律的分析，同时对UGC VoD系统的发展方向做出了展望（P2P），并指出UGC模式自身的优势同时也是缺陷（用户自由度的提高必然会导致监管力度的相对不足）可能造成的对系统发展的阻力，强调UGC管理者需要重视内容二次上传与版权侵犯问题。
+在对UGC模式下内容流行度的分析中，该论文就以下角度展开：
