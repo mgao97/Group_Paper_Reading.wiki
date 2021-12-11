@@ -81,3 +81,15 @@ Group-Paper-Reading-List
 在对UGC模式下内容流行度的分析中，该论文就以下角度展开：
 * 研究popularity分布模型的拟合，基于视频播放量关于视频popularity ranking的分布进行展开，使用不同的模型进行拟合。popularity分布模型服从一种截尾的幂律分布
 * 研究popularity的时间演变，关注不同age的视频收获的request的多少、聚焦在不同的时间跨度下top20的视频age、关注短期的视频views、request和流行度的变化
+
+【第九周----2021.12.04 李睿琛】
+
+- Chang Zhou, Jinze Bai, Junshuai Song, Xiaofei Liu, Zhengchao Zhao, Xiusi Chen, Jun Gao. ATRank: An Attention-Based User Behavior Modeling Framework for Recommendation
+
+这是阿里巴巴和北大联合发表的一篇论文，在电商环境中，用户会存在多种行为：浏览、购买、收藏商品，领取、使用优惠券，搜索关键词等等。由于attention具有抓取序列间的内在关系的能力，因此利用attention来对用户不同的行为进行建模，致力于更全面的融合用户的不同行为。本文针对异构的行为，提出的是一个通用框架，下游任务可以根据业务场景自行设计。文章主要贡献在于：
+
+* 融合多种异构行为数据：project variable_x0002_length heterogenous behavior representations into multiple latent spaces, where behavior interactions can be made under common semantics.
+
+* 自注意力机制：exploit the power of self_x0002_attention mechanism to model each user behavior after con_x0002_sidering the influences brought by other behaviors.
+
+* 扩展性：explore the model to predict multiple types of user behaviors at the same time using only one unified model,
