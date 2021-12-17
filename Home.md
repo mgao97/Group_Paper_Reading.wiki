@@ -92,4 +92,9 @@ Group-Paper-Reading-List
 
 * 自注意力机制：exploit the power of self_x0002_attention mechanism to model each user behavior after con_x0002_sidering the influences brought by other behaviors.
 
-* 扩展性：explore the model to predict multiple types of user behaviors at the same time using only one unified model,
+* 扩展性：explore the model to predict multiple types of user behaviors at the same time using only one unified model.
+
+【第十周----2021.12.11 高敏】
+
+- Donnat C, Zitnik M, Hallac D, et al. Learning structural node embeddings via diffusion wavelets[C]//Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. 2018: 1320-1329.
+这篇文献是来自斯坦福大学Jure团队的一个学习节点embedding的方法GRAPHWAVE。不同于常见的方法（基于局部相似性如DeepWalk或基于结构相似性如Stru2vec），这个工作是从谱图角度出发引入小波变换，利用节点向外传播能量，然后网络的中间结构得到的能量波映射为概率分布，从而得到节点的embedding。文章的实验部分选取了有代表性的（结构对称性）几种网络结构（杠铃图、环图、星图等），实验结果表明能够从结构上捕获到较优的特征，在多个指标上达到最优（RolX次之）。这个方法的优势在于能够利用小波变换能够更好捕获网络中结构上的相似性，从而生成更好的节点embedding，门槛在于对图论谱图理论有深入理解和诸多数学证明。
