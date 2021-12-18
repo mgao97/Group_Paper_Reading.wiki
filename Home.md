@@ -107,5 +107,5 @@ the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
 文章来自于中科大团队，使用百度地图提供的数据，有如下亮点：
 - 网络中含有poi, brand, aspect三种节点，aspect由用户评论中提取而来
 - 为每个poi构建heat map，同时将其周边的空间氛围多个扇形，在扇形内做图卷积，之后距离信息用one-hot编码，由此一个poi可以获得结构和距离的空间信息
-- poi网络被分为diffusion和affinity两个子图(根据谋改革时间窗口内，被同时搜索的poi种类是否相同)，对两子图分别做如上操作
+- poi网络被分为diffusion和affinity两个子图(根据某个时间窗口内被同时搜索的poi种类是否相同——竞争/互补)，对两子图分别做如上操作
 - 通过注意力转移机制构建aa连边等
