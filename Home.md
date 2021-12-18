@@ -98,3 +98,14 @@ Group-Paper-Reading-List
 
 - Donnat C, Zitnik M, Hallac D, et al. Learning structural node embeddings via diffusion wavelets[C]//Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. 2018: 1320-1329.
 这篇文献是来自斯坦福大学Jure团队的一个学习节点embedding的方法GRAPHWAVE。不同于常见的方法（基于局部相似性如DeepWalk或基于结构相似性如Stru2vec），这个工作是从谱图角度出发引入小波变换，利用节点向外传播能量，然后网络的中间结构得到的能量波映射为概率分布，从而得到节点的embedding。文章的实验部分选取了有代表性的（结构对称性）几种网络结构（杠铃图、环图、星图等），实验结果表明能够从结构上捕获到较优的特征，在多个指标上达到最优（RolX次之）。这个方法的优势在于能够利用小波变换能够更好捕获网络中结构上的相似性，从而生成更好的节点embedding，门槛在于对图论谱图理论有深入理解和诸多数学证明。
+
+【第十一周----2021.12.18 崔晨昊】
+
+- Shuangli Li, Jingbo Zhou, Tong Xu1, Hao Liu, Xinjiang Lu, Hui Xiong. Competitive Analysis for Points of Interest. In Proceedings of
+the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+
+文章来自于中科大团队，使用百度地图提供的数据，有如下亮点：
+- 网络中含有poi, brand, aspect三种节点，aspect由用户评论中提取而来
+- 为每个poi构建heat map，同时将其周边的空间氛围多个扇形，在扇形内做图卷积，之后距离信息用one-hot编码，由此一个poi可以获得结构和距离的空间信息
+- poi网络被分为diffusion和affinity两个子图(根据谋改革时间窗口内，被同时搜索的poi种类是否相同)，对两子图分别做如上操作
+- 通过注意力转移机制构建aa连边等
