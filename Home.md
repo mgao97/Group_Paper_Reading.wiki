@@ -109,3 +109,14 @@ the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining
 - 为每个poi构建heat map，同时将其周边的空间分为多个扇形，在扇形内做图卷积，之后距离信息用one-hot编码，由此一个poi可以获得结构和距离的空间信息
 - poi网络被分为diffusion和affinity两个子图(根据某个时间窗口内被同时搜索的poi种类是否相同——竞争/互补)，对两子图分别做如上操作
 - 通过注意力转移机制构建aa连边等
+
+【第十二周----2022.01.22 李睿琛】
+
+- I Know You’ll Be Back: Interpretable New User Clustering and Churn Prediction on a Mobile Social Application
+KDD 2018
+
+文章提出的ClusChurn框架具有通用性，很容易地迁移到任何有用户行为数据的在线平台，主要贡献如下：
+* 通过真实世界的大规模数据分析，关注可解释的流失预测问题，提出联合建模用户类型和流失。
+* 开发了一个通用的自动新用户聚类管道，它为不同的用户类型提供了有价值的见解。
+* 开发了一个预测管道，以联合预测用户类型和用户流失，并通过广泛的实验证明其可解释性和最高性能。
+* 与工业界紧密联系，将 ClusChurn 部署为分析管道，为 Snap Inc 内部的多个相关团队提供实时数据分析和预测。
