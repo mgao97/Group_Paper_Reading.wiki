@@ -132,3 +132,15 @@ KDD 2018
 - Li A, Qin Z, Liu R, et al. Spam review detection with graph convolutional networks[C]//Proceedings of the 28th ACM International Conference on Information and Knowledge Management. 2019: 2703-2711.
 
 这篇工作是闲鱼团队2019发表在CIKM上的一个工作，后来也被评选为CIKM'19最佳工业界论文。这个工作的目的是检测垃圾文本，应用场景不同于之前的在线电商平台（如淘宝、亚马逊等），评论是在购买商品之前就有的，为了应对两个挑战（数据可扩展性和恶意用户的伪装性），其核心思路是关注文本的上下文环境并借助于图卷积网络分别利用二分异构图（用户-评论-商品）获得局部上下文环境中每类实体的embedding和同构图（评论-评论，根据评论相似性构图）获得全局上下文环境中评论的embedding，然后将上述embedding拼接经过分类器给出预测结果。作者所提出的模型架构称为GAS。由于是工业界的文章，实验部分相对比较完整（离线训练+线上训练+系统部署）且验证了方法有效。
+
+【第15周----2022.02.13 崔晨昊】
+
+- Qingsong Lv, Ming Ding, Qiang Liu, Yuxiang Chen,Wenzheng Feng, Siming He, Chang Zhou, Jianguo Jiang, Yuxiao Dong, Jie Tang. 2021. Are we really
+making much progress? Revisiting, benchmarking, and refining heterogeneous graph neural networks. In Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD ’21), August
+
+* 回顾讨论了回顾诸多异构图神经网络模型，这些模型存在如下缺陷
+  * 耗费大、效率低
+  * 实验设计有问题，低估简单模型(GAT)效果，高估新模型效果
+* 给出一个benchmark用于测试异构图神经网络模型效果
+* 给出一个简单但高效的异构图神经网络模型模型
+
