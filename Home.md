@@ -155,6 +155,14 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 为此，文章提出SCM模型对用户流失问题进行建模，很好地拟合了现实中的流失分布，并准确地预测了未来的流失率。
 其中有关社交关系和内容关系的模型推导过程值得学习.
 
+【第17周---- 2022.02.28 黄妮朵】
+* Empirical Analysis of the Growth and Challenges of New Programming Language. 2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC)
+
+这篇文章使用Stack Overflow的数据集进行Rust、Go、Swift三种在SO网站建立后新出现的编程语言的发展历程研究。得到了以下结论：
+1. 使用Score与Interaction Score的一阶差分来间接定义某种编程语言在SO网站上获得了足够多的资源，以得到其发展成熟的时间。
+2. 以用户为抓手，关注各语言的精华贡献者在其他语言方面的回答情况，研究相似语言或前身语言对语言发展的影响，其中Swift语言的发展受益于其前身语言Objective-C，在发展阶段中跳过了发展期直接进入成熟期。
+3. 研究各语言问题的回答模式，观察到Go语言获得第一个回答的时间较长，而Rust语言获得被题主接受的回答的时间较长，得出：Go语言缺乏活跃用户集，Rust语言缺乏专家用户集
+
 【第18周---- 2022.03.06 高敏】
 
 * Zhang M, Chen Y. Link prediction based on graph neural networks[J]. Advances in neural information processing systems, 2018, 31.
