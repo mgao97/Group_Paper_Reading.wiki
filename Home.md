@@ -155,6 +155,12 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 为此，文章提出SCM模型对用户流失问题进行建模，很好地拟合了现实中的流失分布，并准确地预测了未来的流失率。
 其中有关社交关系和内容关系的模型推导过程值得学习.
 
+【第19周----2022.03.13 崔晨昊】
+- Arjun Singhvi et al. CliqueMap: Productionizing an RMABased Distributed Caching System. In ACM SIGCOMM 2021 Conference (SIGCOMM ’21), August 23–28, 2021
+
+本论文提出一种RMA、RPC混杂的分布式缓存系统，缓存采用KV结构，对于不涉及数据改动的读取采用RMA，其他采用更加灵活便于迭代的RPC。需要两次fetch(第一次拿到bucket，第二次拿到内容)来获取缓存的值。通过checksum来保证数据读取的原子性——当内容被修改时，最终的checksum验证会报错。另外，缓存采用R=3.2的Quorum，一份数据有两份冗余，存储或读取只需要想三台服务器中的两台发消息即可。内存的分配以及reshape由RPC请求引发自动后台进行。
+
+
 【第20周----2022.03.20 李睿琛】
 - P. Zhao et al., "Where to Go Next: A Spatio-Temporal Gated Network for Next POI Recommendation," in IEEE Transactions on Knowledge and Data Engineering
 
