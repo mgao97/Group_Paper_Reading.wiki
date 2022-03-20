@@ -155,6 +155,9 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 为此，文章提出SCM模型对用户流失问题进行建模，很好地拟合了现实中的流失分布，并准确地预测了未来的流失率。
 其中有关社交关系和内容关系的模型推导过程值得学习.
 
+【第18周---- 2022.03.06 高敏】
+这篇文章是在SEAL基础上做了一个图-》线图的转换，在此基础上进行链路预测。首先介绍下SEAL的核心思想：SEAL是基于子图的GNN链路预测方法的典型代表。给定一对节点，SEAL首先提取各自节点的k-hop及其以内的子图，然后利用GNN模型学习这两个子图的特征并给出连边预测。在此基础上，本文所提方法主要针对提取到的子图做了一个线图转换，从而减少了子图池化过程中的参数量，同时将该问题转换成节点分类问题。此外，值得一提的是，SEAL还给出大量理论证明其伽马启发式学习理论能够囊括一些传统方法中的节点相似性指标（如common neighbor, katz centrality等）。
+
 【第19周----2022.03.13 崔晨昊】
 - Arjun Singhvi et al. CliqueMap: Productionizing an RMABased Distributed Caching System. In ACM SIGCOMM 2021 Conference (SIGCOMM ’21), August 23–28, 2021
 
