@@ -151,6 +151,7 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 1. 用户流失现象中社交和内容链接的共同驱动机制是什么？
 2. 如何对这种如此驱动的机制进行建模并预测用户流失概率随时间的变化？
 3. 社交链接和内容链接的最佳比例是用户留存的最佳比例？
+
 为此，文章提出SCM模型对用户流失问题进行建模，很好地拟合了现实中的流失分布，并准确地预测了未来的流失率。
 其中有关社交关系和内容关系的模型推导过程值得学习.
 
@@ -161,4 +162,5 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 1. 提出一种创新的门机制方法来模拟 LSTM 架构下check-in之间的时间和空间间隔。
 2. 提出了一个 STGN 模型，将时间门和距离门结合起来，以捕获签到之间的间隔信息。
 3. 对四个大型真实世界数据集进行了实验，以评估我们提出的模型的性能。
+
 虽然从实验结果来看，模型性能提升不太明显，但其修改LSTM架构和实验方法或许可供参考。
