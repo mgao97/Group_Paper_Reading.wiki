@@ -144,3 +144,21 @@ making much progress? Revisiting, benchmarking, and refining heterogeneous graph
 * 给出一个benchmark用于测试异构图神经网络模型效果
 * 给出一个简单但高效的异构图神经网络模型模型
 
+【第16周----2022.02.21 李睿琛】
+- Yunfei Lu, Linyun Yu, Peng Cui, Chengxi Zang, Renzhe Xu, Yihao Liu, Lei Li, and Wenwu Zhu. 2019. Uncovering the Co-driven Mechanism of Social and Content Links in User Churn Phenomena. In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD '19).
+
+本篇论文目标是解决以下三个问题：
+1. 用户流失现象中社交和内容链接的共同驱动机制是什么？
+2. 如何对这种如此驱动的机制进行建模并预测用户流失概率随时间的变化？
+3. 社交链接和内容链接的最佳比例是用户留存的最佳比例？
+为此，文章提出SCM模型对用户流失问题进行建模，很好地拟合了现实中的流失分布，并准确地预测了未来的流失率。
+其中有关社交关系和内容关系的模型推导过程值得学习.
+
+【第20周----2022.03.20 李睿琛】
+- P. Zhao et al., "Where to Go Next: A Spatio-Temporal Gated Network for Next POI Recommendation," in IEEE Transactions on Knowledge and Data Engineering
+
+本篇论文针对时间和地理因素修改LSTM的接口，一定程度提升了POI预测的准确率，贡献有以下三点:
+1. 提出一种创新的门机制方法来模拟 LSTM 架构下check-in之间的时间和空间间隔。
+2. 提出了一个 STGN 模型，将时间门和距离门结合起来，以捕获签到之间的间隔信息。
+3. 对四个大型真实世界数据集进行了实验，以评估我们提出的模型的性能。
+虽然从实验结果来看，模型性能提升不太明显，但其修改LSTM架构和实验方法或许可供参考。
