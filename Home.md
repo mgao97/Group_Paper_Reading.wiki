@@ -187,3 +187,8 @@ code link: https://github.com/muhanzhang/SEAL
 3. 对四个大型真实世界数据集进行了实验，以评估我们提出的模型的性能。
 
 虽然从实验结果来看，模型性能提升不太明显，但其修改LSTM架构和实验方法或许可供参考。
+
+【第22周----2022.04.01 高敏】
+- Ding K, Zhou Q, Tong H, et al. Few-shot network anomaly detection via cross-network meta-learning[C]//Proceedings of the Web Conference 2021. 2021: 2448-2456.
+
+这篇工作通过引入跨网络元学习解决了小样本异常检测问题。具体来讲，这个工作首先设计了一个图偏差网络（Graph Deviation Networks）首先利用少量的异常样本学习正常样本和异常样本之间的显著偏差，然后结合跨网络间的元学习来迁移多个辅助网络的信息从而实现小样本异常检测。其中，图偏差网络包括网络编码器（2层GCN）、异常评估器（2 feed-forward layers）和偏差损失构成（对比高斯分布）。实验部分在三个公开数据集上进行了对比实验和消融实验和参数敏感性分析，评估指标主要有AUC-ROC、AUC-PR和Presion@K(在给出K个异常中真的异常的占比)。
