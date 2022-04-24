@@ -192,3 +192,12 @@ code link: https://github.com/muhanzhang/SEAL
 - Ding K, Zhou Q, Tong H, et al. Few-shot network anomaly detection via cross-network meta-learning[C]//Proceedings of the Web Conference 2021. 2021: 2448-2456.
 
 这篇工作通过引入跨网络元学习解决了小样本异常检测问题。具体来讲，这个工作首先设计了一个图偏差网络（Graph Deviation Networks）首先利用少量的异常样本学习正常样本和异常样本之间的显著偏差，然后结合跨网络间的元学习来迁移多个辅助网络的信息从而实现小样本异常检测。其中，图偏差网络包括网络编码器（2层GCN）、异常评估器（2 feed-forward layers）和偏差损失构成（对比高斯分布）。实验部分在三个公开数据集上进行了对比实验和消融实验和参数敏感性分析，评估指标主要有AUC-ROC、AUC-PR和Presion@K(在给出K个异常中真的异常的占比)。
+
+【第24周----2022.04.20 李睿琛】
+- Wu, Hao, et al. "PECAM: privacy-enhanced video streaming and analytics via securely-reversible transformation." Proceedings of the 27th Annual International Conference on Mobile Computing and Networking. 2021.
+
+这篇工作介绍一种可安全恢复的视觉信息变换及隐写技术。编码器会实时地对视频进行隐私保护，被保护后的视频可以用于人工检查、智能分析和存储以备回溯分析。
+
+* 该论文还论证了，拥有最新人脸识别工具和丰富计算资源的攻击者无法在 PECAM 保护的视频中检测到任何人脸身份。
+* PECAM系统针对隐私保护视频优化了网络带宽使用，在相同传输数据质量的情况下，PECAM 的带宽效率是H.264的1.8倍。
+* PECAM 同时对系统运行性能进行了优化，其运行延迟满足 VSA 前端源的实时要求，比流行的 CycleGAN 和 YoloV3 的计算速度分别快12.3倍和46.8倍。
