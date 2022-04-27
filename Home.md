@@ -206,3 +206,12 @@ code link: https://github.com/muhanzhang/SEAL
 * 该论文还论证了，拥有最新人脸识别工具和丰富计算资源的攻击者无法在 PECAM 保护的视频中检测到任何人脸身份。
 * PECAM系统针对隐私保护视频优化了网络带宽使用，在相同传输数据质量的情况下，PECAM 的带宽效率是H.264的1.8倍。
 * PECAM 同时对系统运行性能进行了优化，其运行延迟满足 VSA 前端源的实时要求，比流行的 CycleGAN 和 YoloV3 的计算速度分别快12.3倍和46.8倍。
+
+【第25周----2022.4.24 崔晨昊】
+- Mikhail Fomichev, Julia Hesse, Lars Almon, Timm Lippert, Jun Han, and Matthias Hollick. 2021. FastZIP: Faster and More Secure Zero-Interaction Pairing. In The 19th Annual International Conference on Mobile Systems, Applications, and Services (MobiSys ’21), June 24-July 2, 2021, Virtual, WI, USA. ACM, New
+York, NY, USA, 14 pages. https://doi.org/10.1145/3458864.3467883
+
+这篇文章聚焦对ZIP(零交互配对)从配对时间和安全性两个方面的改进。ZIP使用设备周边环境的context模糊匹配来验证设备处于同一时空。
+
+* 使用fPAKE对fingerprints的每个位并行交换信息，使得短fingerprints依然有较大的熵。
+* 将多个传感器的数据拼接为fingerprints，减少了采集时间，增加了安全性
