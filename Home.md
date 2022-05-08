@@ -215,3 +215,12 @@ York, NY, USA, 14 pages. https://doi.org/10.1145/3458864.3467883
 
 * 使用fPAKE对fingerprints的每个位并行交换信息，使得短fingerprints依然有较大的熵。
 * 将多个传感器的数据拼接为fingerprints，减少了采集时间，增加了安全性
+
+【第27周----2022.5.9 陈鑫源】
+- Di Gao, Hao Lin, Zhenhua Li, Feng Qian, Qi Alfred Chen, Zhiyun Qian, Wei Liu, Liangyi Gong, and Yunhao Liu. 2021. A nationwide census on wifi security threats: prevalence, riskiness, and the economics. In <i>Proceedings of the 27th Annual International Conference on Mobile Computing and Networking</i> (<i>MobiCom '21</i>). Association for Computing Machinery, New York, NY, USA, 242–255. https://doi.org/10.1145/3447993.3448620
+
+The researchers conducted a nationwide census on wifi security threats by collecting data from the WiSC (Wi-Fi security checker) module of the popular Chinese Wi-Fi Manager Android app. 
+
+WiSC collects Wi-Fi information to detect ARP spoofing, DHCP spoofing and TCP / DNS hijacking.
+
+This paper also discussed the business model of ad injection of access points and modelled the optimal attack strategy, such as ad injecting rate. It also pointed out the bottle neck of this business model, i.e. the Web Analytics Platforms, and dicussed ways to circumventing ad injection and breaking this business model.
