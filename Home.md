@@ -233,3 +233,10 @@ The researchers conducted a nationwide census on wifi security threats by collec
 WiSC collects Wi-Fi information to detect ARP spoofing, DHCP spoofing and TCP / DNS hijacking.
 
 This paper also discussed the business model of ad injection of access points and modelled the optimal attack strategy, such as ad injecting rate. It also pointed out the bottle neck of this business model, i.e. the Web Analytics Platforms, and dicussed ways to circumventing ad injection and breaking this business model.
+
+【第28周----2022.5.11 高敏】
+- Li Z, Wang H, Zhang P, et al. Live-Streaming Fraud Detection: A Heterogeneous Graph Neural Network Approach[C]//Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining. 2021: 3670-3678.
+
+* 这篇工作是面向直播平台设计的一种欺诈检测方案。在直播场景下，作者构建了用户、直播流、项目（产品）三类节点类型，并结合这三类节点embedding、两两之间的关系embedding以及产生交易行为的一些特征利用分类器实现欺诈检测的目的。
+
+* 实验评估部分包括离线评估和线上评估以及case study。数据集分训练集、测试集两部分（各自对应时间周期均为1周）。Accuracy可达96%以上，R@90P接近90%，对比baseline相对较少（4个，2个GNN基本模型，2个异构🤮模型），线上验证和case study都做得比较充分。此外，还有一个地理位置聚集性发现（广东和云南较密集）。
