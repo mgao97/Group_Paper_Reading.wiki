@@ -240,3 +240,12 @@ This paper also discussed the business model of ad injection of access points an
 * 这篇工作是面向直播平台设计的一种欺诈检测方案。在直播场景下，作者构建了用户、直播流、项目（产品）三类节点类型，并结合这三类节点embedding、两两之间的关系embedding以及产生交易行为的一些特征利用分类器实现欺诈检测的目的。
 
 * 实验评估部分包括离线评估和线上评估以及case study。数据集分训练集、测试集两部分（各自对应时间周期均为1周）。Accuracy可达96%以上，R@90P接近90%，对比baseline相对较少（4个，2个GNN基本模型，2个异构模型），线上验证和case study都做得比较充分。此外，还有一个地理位置聚集性发现（广东和云南较密集）。
+
+
+
+【第周----2022.6.10 高敏】
+- Lyu D, Yuan Y, Wang L, et al. Investigating and modeling the dynamics of long ties[J]. Communications Physics, 2022, 5(1): 1-9.
+
+* 这篇工作是研究网络中长边的存在以及动态演化过程。作者主要从长边长期持续性、转化性以及稳定性等多个角度进行了探索和分析，发现随时间变化，长边能够持续较长时间而且还相对比较稳定（即很大比例仍然能够维持长边）。针对这一发现，作者提出三种假设（度异质性、幸存者偏差和有价值的长边）并予以验证，最后验证最后一个假设是成立的。
+
+* 数据集来自全球通话网络，时间跨度为2年。
