@@ -241,7 +241,12 @@ This paper also discussed the business model of ad injection of access points an
 
 * 实验评估部分包括离线评估和线上评估以及case study。数据集分训练集、测试集两部分（各自对应时间周期均为1周）。Accuracy可达96%以上，R@90P接近90%，对比baseline相对较少（4个，2个GNN基本模型，2个异构模型），线上验证和case study都做得比较充分。此外，还有一个地理位置聚集性发现（广东和云南较密集）。
 
+【第30周----2022.5.29 李睿琛】
+- Qu, Leigang, et al. "Dynamic modality interaction modeling for image-text retrieval." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2021.
 
+图像-文本检索是信息检索中的一个基本的分支。虽然目前在联系视觉和语言的方面已经取得了很大的进展，但由于模态内推理（intra-modal reasoning ） 和跨模态对齐（cross-modal alignment） 的难题，图像-文本检索仍然具有挑战性。现有的模态交互方法在公共数据集上取得了不错的结果。然而，这些方法严重依赖于手工设计的交互模式设计，因此缺乏灵活性。
+
+而本文中，作者提出了一个统一的图像-文本检索模式交互建模框架，首次通过**动态路由**学习来探索交互模式。更加具体来说，作者首先设计了**四种类型的单元**来执行不同的内部交互操作和动态路由器来进行路由学习。然后引入了路径决策的语义路径一致性正则化方法。作者在两个基准数据集上进行了实验，结果证明了该方法的有效性和优越性。
 
 【第周----2022.6.10 高敏】
 - Lyu D, Yuan Y, Wang L, et al. Investigating and modeling the dynamics of long ties[J]. Communications Physics, 2022, 5(1): 1-9.
