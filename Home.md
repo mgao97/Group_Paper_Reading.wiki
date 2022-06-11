@@ -248,7 +248,14 @@ This paper also discussed the business model of ad injection of access points an
 
 而本文中，作者提出了一个统一的图像-文本检索模式交互建模框架，首次通过**动态路由**学习来探索交互模式。更加具体来说，作者首先设计了**四种类型的单元**来执行不同的内部交互操作和动态路由器来进行路由学习。然后引入了路径决策的语义路径一致性正则化方法。作者在两个基准数据集上进行了实验，结果证明了该方法的有效性和优越性。
 
-【第周----2022.6.10 高敏】
+
+【第31周----2022.6.4 黄妮朵】
+- Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. 2016. "Why Should I Trust You?": Explaining the Predictions of Any Classifier. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD '16). 
+
+这篇工作作者关注机器的信任问题，将用户对一个模型的信任解读为两个维度：用户对模型的一次预测结果的信任与用户对模型的信任。作者分别就这两个维度提出了LIME与SP-LIME两个模型，对机器学习做出判断的过程提供解释，并使用文本分类器，图像分类器两种机器学习模型作为实例阐释了该模型的工作过程。
+
+
+【第32周----2022.6.10 高敏】
 - Lyu D, Yuan Y, Wang L, et al. Investigating and modeling the dynamics of long ties[J]. Communications Physics, 2022, 5(1): 1-9.
 
 * 这篇工作是研究网络中长边的存在以及动态演化过程。作者主要从长边长期持续性、转化性以及稳定性等多个角度进行了探索和分析，发现随时间变化，长边能够持续较长时间而且还相对比较稳定（即很大比例仍然能够维持长边）。针对这一发现，作者提出三种假设（度异质性、幸存者偏差和有价值的长边）并予以验证，最后验证最后一个假设是成立的。
