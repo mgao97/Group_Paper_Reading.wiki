@@ -216,7 +216,7 @@ York, NY, USA, 14 pages. https://doi.org/10.1145/3458864.3467883
 * 使用fPAKE对fingerprints的每个位并行交换信息，使得短fingerprints依然有较大的熵。
 * 将多个传感器的数据拼接为fingerprints，减少了采集时间，增加了安全性
 
-【第28周----2022.4.30 黄妮朵】
+【第26周----2022.4.30 黄妮朵】
 - S. Ding, Z. Yue, S. Yang, F. Niu and Y. Zhang, "A Novel Trust Model Based Overlapping Community Detection Algorithm for Social Networks," in IEEE Transactions on Knowledge and Data Engineering, vol. 32, no. 11, pp. 2101-2114, 1 Nov. 2020, doi: 10.1109/TKDE.2019.2914201.
 
 这篇工作介绍了一种基于信任模型的社交网络重叠社区检测算法，提出一种信任模型的构建方式，并基于这种信任模型给出TCLDA一种划分社交网络重叠社群的计算方法。现有检测重叠社群的工作基本上基于两个出发点：
