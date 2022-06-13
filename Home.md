@@ -241,6 +241,12 @@ This paper also discussed the business model of ad injection of access points an
 
 * 实验评估部分包括离线评估和线上评估以及case study。数据集分训练集、测试集两部分（各自对应时间周期均为1周）。Accuracy可达96%以上，R@90P接近90%，对比baseline相对较少（4个，2个GNN基本模型，2个异构模型），线上验证和case study都做得比较充分。此外，还有一个地理位置聚集性发现（广东和云南较密集）。
 
+【第29周----2022.5.21 罗诗雨】
+- Residential links under the weather SIGCOMM '19: Proceedings of the ACM Special Interest Group on Data Communication
+- 这篇工作讲了天气对住宅链接的影响，天气是对我们重要基础设施稳定性的主要威胁之一。这项工作是首次尝试量化天气对住宅停电的影响。调查天气导致的住宅网络中断具有挑战性，因为住宅互联网是异质性的：有不同的媒体类型、不同的协议和不同的供应商，在不同的当地气候和地理环境中。在估计天气如何影响这些不同的链接时，对这些不同因素的敏感性导致了狭窄的分类。为了解决这些问题，我们进行了一项大规模的研究，研究了八年的主动中断测量，这些测量是在美国大部分地区最后一英里互联网基础设施的收集的。
+- 使用ThunderPing 探测时间和地点，通过探测美国住宅IP地址收集的八年数据集，我们表明，各种天气状况都会使互联网辍学的可能性膨胀。我们量化了这种膨胀，并表明它因天气类型、链接类型和地理位置的不同而不同。我们还表明，在天气事件中，从断网中恢复的时间会增加。
+
+
 【第30周----2022.5.29 李睿琛】
 - Qu, Leigang, et al. "Dynamic modality interaction modeling for image-text retrieval." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2021.
 
