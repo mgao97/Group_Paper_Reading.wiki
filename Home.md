@@ -227,6 +227,9 @@ This paper also discussed the business model of ad injection of access points an
 
 [June 18, 2022 Teddy Xinyuan Chen]
 - V. K. Adhikari et al., "Measurement Study of Netflix, Hulu, and a Tale of Three CDNs," in IEEE/ACM Transactions on Networking, vol. 23, no. 6, pp. 1984-1997, Dec. 2015, doi: 10.1109/TNET.2014.2354262.
+- Overview
+  - How the 3 CDNs performed & how are they selected for users when using Netflix or Hulu.
+  - Some possible better strategies that improves Quality of Experience while conforming to the business constraints.
 - [slides](https://github.com/tddschn/sharing/raw/master/presentations/Measurement_Study_of_Netflix_Hulu_and_a_Tale_of_Three_CDNs-slides-20220618.pdf)
 - [presentation recording](https://youtu.be/fZtKxMgGhNQ)
 <iframe width="1264" height="527" src="https://www.youtube.com/embed/fZtKxMgGhNQ" title="Measurement Study of Netflix Hulu and a Tale of Three CDNs - Paper reading sharing - Teddy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
