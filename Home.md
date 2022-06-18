@@ -216,6 +216,15 @@ York, NY, USA, 14 pages. https://doi.org/10.1145/3458864.3467883
 * 使用fPAKE对fingerprints的每个位并行交换信息，使得短fingerprints依然有较大的熵。
 * 将多个传感器的数据拼接为fingerprints，减少了采集时间，增加了安全性
 
+【第26周----2022.4.30 黄妮朵】
+- S. Ding, Z. Yue, S. Yang, F. Niu and Y. Zhang, "A Novel Trust Model Based Overlapping Community Detection Algorithm for Social Networks," in IEEE Transactions on Knowledge and Data Engineering, vol. 32, no. 11, pp. 2101-2114, 1 Nov. 2020, doi: 10.1109/TKDE.2019.2914201.
+
+这篇工作介绍了一种基于信任模型的社交网络重叠社区检测算法，提出一种信任模型的构建方式，并基于这种信任模型给出TCLDA一种划分社交网络重叠社群的计算方法。现有检测重叠社群的工作基本上基于两个出发点：
+
+* 基于节点链路的算法：将社区检测问题转换为图形问题
+* 基于节点内容的算法 ：将社区检测问题转换为节点聚类问题
+
+
 【第27周----2022.5.9 陈鑫源】
 - Di Gao, Hao Lin, Zhenhua Li, Feng Qian, Qi Alfred Chen, Zhiyun Qian, Wei Liu, Liangyi Gong, and Yunhao Liu. 2021. A nationwide census on wifi security threats: prevalence, riskiness, and the economics. In <i>Proceedings of the 27th Annual International Conference on Mobile Computing and Networking</i> (<i>MobiCom '21</i>). Association for Computing Machinery, New York, NY, USA, 242–255. https://doi.org/10.1145/3447993.3448620
 
@@ -225,7 +234,41 @@ WiSC collects Wi-Fi information to detect ARP spoofing, DHCP spoofing and TCP / 
 
 This paper also discussed the business model of ad injection of access points and modelled the optimal attack strategy, such as ad injecting rate. It also pointed out the bottle neck of this business model, i.e. the Web Analytics Platforms, and dicussed ways to circumventing ad injection and breaking this business model.
 
-[June 18, 2022 Teddy Xinyuan Chen]
+【第28周----2022.5.11 高敏】
+- Li Z, Wang H, Zhang P, et al. Live-Streaming Fraud Detection: A Heterogeneous Graph Neural Network Approach[C]//Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining. 2021: 3670-3678.
+
+* 这篇工作是面向直播平台设计的一种欺诈检测方案。在直播场景下，作者构建了用户、直播流、项目（产品）三类节点类型，并结合这三类节点embedding、两两之间的关系embedding以及产生交易行为的一些特征利用分类器实现欺诈检测的目的。
+
+* 实验评估部分包括离线评估和线上评估以及case study。数据集分训练集、测试集两部分（各自对应时间周期均为1周）。Accuracy可达96%以上，R@90P接近90%，对比baseline相对较少（4个，2个GNN基本模型，2个异构模型），线上验证和case study都做得比较充分。此外，还有一个地理位置聚集性发现（广东和云南较密集）。
+
+【第29周----2022.5.21 罗诗雨】
+- Residential links under the weather SIGCOMM '19: Proceedings of the ACM Special Interest Group on Data Communication
+- 这篇工作讲了天气对住宅链接的影响，天气是对我们重要基础设施稳定性的主要威胁之一。这项工作是首次尝试量化天气对住宅停电的影响。调查天气导致的住宅网络中断具有挑战性，因为住宅互联网是异质性的：有不同的媒体类型、不同的协议和不同的供应商，在不同的当地气候和地理环境中。在估计天气如何影响这些不同的链接时，对这些不同因素的敏感性导致了狭窄的分类。为了解决这些问题，我们进行了一项大规模的研究，研究了八年的主动中断测量，这些测量是在美国大部分地区最后一英里互联网基础设施的收集的。
+- 使用ThunderPing 探测时间和地点，通过探测美国住宅IP地址收集的八年数据集，我们表明，各种天气状况都会使互联网辍学的可能性膨胀。我们量化了这种膨胀，并表明它因天气类型、链接类型和地理位置的不同而不同。我们还表明，在天气事件中，从断网中恢复的时间会增加。
+
+
+【第30周----2022.5.29 李睿琛】
+- Qu, Leigang, et al. "Dynamic modality interaction modeling for image-text retrieval." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2021.
+
+图像-文本检索是信息检索中的一个基本的分支。虽然目前在联系视觉和语言的方面已经取得了很大的进展，但由于模态内推理（intra-modal reasoning ） 和跨模态对齐（cross-modal alignment） 的难题，图像-文本检索仍然具有挑战性。现有的模态交互方法在公共数据集上取得了不错的结果。然而，这些方法严重依赖于手工设计的交互模式设计，因此缺乏灵活性。
+
+而本文中，作者提出了一个统一的图像-文本检索模式交互建模框架，首次通过**动态路由**学习来探索交互模式。更加具体来说，作者首先设计了**四种类型的单元**来执行不同的内部交互操作和动态路由器来进行路由学习。然后引入了路径决策的语义路径一致性正则化方法。作者在两个基准数据集上进行了实验，结果证明了该方法的有效性和优越性。
+
+
+【第31周----2022.6.4 黄妮朵】
+- Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. 2016. "Why Should I Trust You?": Explaining the Predictions of Any Classifier. In Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD '16). 
+
+这篇工作作者关注机器的信任问题，将用户对一个模型的信任解读为两个维度：用户对模型的一次预测结果的信任与用户对模型的信任。作者分别就这两个维度提出了LIME与SP-LIME两个模型，对机器学习做出判断的过程提供解释，并使用文本分类器，图像分类器两种机器学习模型作为实例阐释了该模型的工作过程。
+
+
+【第32周----2022.6.10 高敏】
+- Lyu D, Yuan Y, Wang L, et al. Investigating and modeling the dynamics of long ties[J]. Communications Physics, 2022, 5(1): 1-9.
+
+* 这篇工作是研究网络中长边的存在以及动态演化过程。作者主要从长边长期持续性、转化性以及稳定性等多个角度进行了探索和分析，发现随时间变化，长边能够持续较长时间而且还相对比较稳定（即很大比例仍然能够维持长边）。针对这一发现，作者提出三种假设（度异质性、幸存者偏差和有价值的长边）并予以验证，最后验证最后一个假设是成立的。
+
+* 数据集来自全球通话网络，时间跨度为2年。
+
+[Week 33 - June 18, 2022 Teddy Xinyuan Chen]
 - V. K. Adhikari et al., "Measurement Study of Netflix, Hulu, and a Tale of Three CDNs," in IEEE/ACM Transactions on Networking, vol. 23, no. 6, pp. 1984-1997, Dec. 2015, doi: 10.1109/TNET.2014.2354262.
 - Overview
   - How the 3 CDNs performed & how are they selected for users when using Netflix or Hulu.
