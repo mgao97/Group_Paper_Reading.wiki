@@ -224,3 +224,9 @@ The researchers conducted a nationwide census on wifi security threats by collec
 WiSC collects Wi-Fi information to detect ARP spoofing, DHCP spoofing and TCP / DNS hijacking.
 
 This paper also discussed the business model of ad injection of access points and modelled the optimal attack strategy, such as ad injecting rate. It also pointed out the bottle neck of this business model, i.e. the Web Analytics Platforms, and dicussed ways to circumventing ad injection and breaking this business model.
+
+[June 18, 2022 Teddy Xinyuan Chen]
+- V. K. Adhikari et al., "Measurement Study of Netflix, Hulu, and a Tale of Three CDNs," in IEEE/ACM Transactions on Networking, vol. 23, no. 6, pp. 1984-1997, Dec. 2015, doi: 10.1109/TNET.2014.2354262.
+- [slides](https://github.com/tddschn/sharing/raw/master/presentations/Measurement_Study_of_Netflix_Hulu_and_a_Tale_of_Three_CDNs-slides-20220618.pdf)
+- [presentation recording](https://youtu.be/fZtKxMgGhNQ)
+<iframe width="1264" height="527" src="https://www.youtube.com/embed/fZtKxMgGhNQ" title="Measurement Study of Netflix Hulu and a Tale of Three CDNs - Paper reading sharing - Teddy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
