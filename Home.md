@@ -275,3 +275,8 @@ This paper also discussed the business model of ad injection of access points an
   - Some possible better strategies that improves Quality of Experience while conforming to the business constraints.
 - [slides](https://github.com/tddschn/sharing/raw/master/presentations/Measurement_Study_of_Netflix_Hulu_and_a_Tale_of_Three_CDNs-slides-20220618.pdf)
 - [presentation recording](https://youtu.be/fZtKxMgGhNQ)
+
+【第35周----2022.7.3 崔晨昊】
+- Li S, Xie R, Zhu Y, et al. User-Centric Conversational Recommendation with Multi-Aspect User Modeling[J]. arXiv preprint arXiv:2204.09263, 2022.
+
+该工作主要针对于CRS(对话推荐系统)，与传统方法不同的是，该工作从当前会话(session)、历史会话、相似用户中，对CRS的三个要素：Entity(对话中出现的实体)、Word(对话的单词)、Item(最终推荐给用户的实体)进行嵌入并最终总和为一个表示。embedding过程基本一致，均是R-GCN方法。
