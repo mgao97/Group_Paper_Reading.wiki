@@ -188,12 +188,12 @@ code link: https://github.com/muhanzhang/SEAL
 
 虽然从实验结果来看，模型性能提升不太明显，但其修改LSTM架构和实验方法或许可供参考。
 
-【第22周----2022.04.01 高敏】
+【第22周----2022.04.01 黄妮朵】
 - Silvery Fu,Saurabh Gupta,Radhika Mittal,Sylvia Ratnasamy'On the Use of ML for Blackbox System Performance Prediction'.Proceeding of the 18th USENIX Symposium on Networked Systems Design and Implementation.
 
 文章讨论了使用机器学习进行黑盒系统性能预测的问题。文章给出的答案是No。首先系统性能预测很重要，好的预测可以提高系统性能,帮助我们选择正确的硬件，优化云计算支出等。性能预测简单地说就是发现系统参数和性能之间的映射关系，这些参数可以是工人数量和输入规模等，而性能可以是工作完成时间等。性能预测有下边几个挑战,首先预测需要准确，其次应该简单易用无需详细了解系统内部，最后希望预测器是通用的意味着该方法将适用于广泛的应用和用例。文章使用了7个系统框架，选择了13个应用工作负载从数据的键值存储到模型调查再到网页寄存，我们研究了三种常见的预测类型，包括不同数量的参数输入规模和不同的资源配置。使用了常用的6种机器学习预测模型：K-近邻、随机森林、线性回归、SVM，kernel SVM和神经网络。然后，我们训练每个模型来预测一个特定的参数p对一个给定的应用程序A的性能的影响。鉴于机器学习在很多领域的成功应用，所以文章提出机器学习是否可以提供一个精确通用且简单的系统性能预测器。
 
-【第23周----2022.04.08 罗诗雨】
+【第23周----2022.04.08 高敏】
 - Ding K, Zhou Q, Tong H, et al. Few-shot network anomaly detection via cross-network meta-learning[C]//Proceedings of the Web Conference 2021. 2021: 2448-2456.
 
 这篇工作通过引入跨网络元学习解决了小样本异常检测问题。具体来讲，这个工作首先设计了一个图偏差网络（Graph Deviation Networks）首先利用少量的异常样本学习正常样本和异常样本之间的显著偏差，然后结合跨网络间的元学习来迁移多个辅助网络的信息从而实现小样本异常检测。其中，图偏差网络包括网络编码器（2层GCN）、异常评估器（2 feed-forward layers）和偏差损失构成（对比高斯分布）。实验部分在三个公开数据集上进行了对比实验和消融实验和参数敏感性分析，评估指标主要有AUC-ROC、AUC-PR和Presion@K(在给出K个异常中真的异常的占比)。
@@ -280,3 +280,12 @@ This paper also discussed the business model of ad injection of access points an
 - Li S, Xie R, Zhu Y, et al. User-Centric Conversational Recommendation with Multi-Aspect User Modeling[J]. arXiv preprint arXiv:2204.09263, 2022.
 
 该工作主要针对于CRS(对话推荐系统)，与传统方法不同的是，该工作从当前会话(session)、历史会话、相似用户中，对CRS的三个要素：Entity(对话中出现的实体)、Word(对话的单词)、Item(最终推荐给用户的实体)进行嵌入并最终总和为一个表示。embedding过程基本一致，均是R-GCN方法。
+
+【第38周----2022.7.24 高敏】
+- Zhang S, Zhong H, Yuan Z, et al. Scalable Heterogeneous Graph Neural Networks for Predicting High-potential Early-stage Startups[C]//Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining. 2021: 2202-2211.
+
+本文主要提出一种面向预测早早期有潜力初创公司这一任务的可扩展性异构图模型。整体思路沿用一个前期工作图马尔可夫神经网络模型GMNN（利用统计关系学习SRL来建模对象节点标签之间的依赖性，并将这种标签之间的依赖性融入到GNN的学习过程中，整体用EM算法框架来实现优化。）针对GMNN不能解决异构图上的预测任务以及GCN模块在scalability和capacity方面的不足因此不适用于大规模网络，作者主要修改了图学习模块和scalability这两个挑战。
+
+* 首先，对GCN模块作了一个轻量级的修改，具体而言只是用一个线性层来完成图信息聚合和传播；
+* 其次，在MAP推断部分采用一个快速的convex optimization算法；
+* 最后，作者在两个真是网络上验证了模型的有效性。
