@@ -288,4 +288,4 @@ This paper also discussed the business model of ad injection of access points an
 
 * 首先，对GCN模块作了一个轻量级的修改，具体而言只是用一个线性层来完成图信息聚合和传播；
 * 其次，在MAP推断部分采用一个快速的convex optimization算法；
-* 最后，作者在两个真是网络上验证了模型的有效性。
+* 最后，作者在两个真实网络上验证了模型的有效性。
