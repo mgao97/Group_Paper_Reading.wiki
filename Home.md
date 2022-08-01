@@ -289,3 +289,8 @@ This paper also discussed the business model of ad injection of access points an
 * 首先，对GCN模块作了一个轻量级的修改，具体而言只是用一个线性层来完成图信息聚合和传播；
 * 其次，在MAP推断部分采用一个快速的convex optimization算法；
 * 最后，作者在两个真实网络上验证了模型的有效性。
+
+【第39周----2022.7.31 阮辉】
+- Chuizheng Meng, Sirisha Rambhatla, Yan Liu: Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling. KDD 2021: 1202-1211
+
+本文主要是提出了对时空模型进行联邦学习的方法。联邦学习包括两类实体，一个是服务端，另一类是客户节点。客户节点训练时间模型进行预测任务的训练，服务端既对各个参加联邦学习的节点进行聚合，又训练一个GNN模型，GNN的输入是节点的特征向量，但为了防止所有数据集中来训练GNN，本文采用了split learning的方法实现GNN的训练，但这会带来较大的通信开销。为了减少通信开销，本文提出了客户端和服务端交替训练模型的策略，即两个模型训练时无需保持全部向量的同步更新，这使得通信开销减半。本文的贡献在于让GNN模型在联邦学习中实现了训练，同时采用了交替的策略减少了通信开销。
