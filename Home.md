@@ -294,3 +294,10 @@ This paper also discussed the business model of ad injection of access points an
 - Chuizheng Meng, Sirisha Rambhatla, Yan Liu: Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling. KDD 2021: 1202-1211
 
 本文主要是提出了对时空模型进行联邦学习的方法。联邦学习包括两类实体，一个是服务端，另一类是客户节点。客户节点训练时间模型进行预测任务的训练，服务端既对各个参加联邦学习的节点进行聚合，又训练一个GNN模型，GNN的输入是节点的特征向量，但为了防止所有数据集中来训练GNN，本文采用了split learning的方法实现GNN的训练，但这会带来较大的通信开销。为了减少通信开销，本文提出了客户端和服务端交替训练模型的策略，即两个模型训练时无需保持全部向量的同步更新，这使得通信开销减半。本文的贡献在于让GNN模型在联邦学习中实现了训练，同时采用了交替的策略减少了通信开销。
+
+【第40周----2022.8.7 叶波甸】
+- Tang, Xianfeng, et al. "Knowing your fate: Friendship, action and temporal explanations for user engagement prediction on social apps." Proceedings of the 26th ACM SIGKDD international conference on knowledge discovery & data mining. 2020.
+
+文章提出了一个端到端的神经框架：FATE，且在其中融入朋友关系、用户交互、用户行为这三个重要因素，从而对用户在社交网络中的参与度进行可解释性预测。
+FATE主要有friendship module，temporal module、user engagement score generation这三个部分。friendship module完成对社交网络和user graph中的用户交互进行建模，并生成对应包含每个时间段和用户行为的表示。temporal module基于tensor-based LSTM(tLSTM)捕获每个图表示中的时序关系。user engagement score generation这部分根据tLSTM输出的结果使用混合注意力机制调节用户参与度预测结果，同时还联合重要性向量作为解释。因为从全局的角度更能理解不同特征的重要性，文章将用户参与度的全局解释作为问题，采用Expectation–Maximization（EM）的方法去学习用户行为、时序关系对用户参与度的贡献。
+最后，FATE相比目前最前沿的方法，降低了大约10%的错误率，减少了20%的运行时间。同时也分别对上述三个重要因素评分与用户行为之间的关系，从而对FATE可解释性进行了说明。
