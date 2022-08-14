@@ -274,7 +274,6 @@ This paper also discussed the business model of ad injection of access points an
   - How the 3 CDNs performed & how are they selected for users when using Netflix or Hulu.
   - Some possible better strategies that improves Quality of Experience while conforming to the business constraints.
 - [slides](https://github.com/tddschn/sharing/raw/master/presentations/Measurement_Study_of_Netflix_Hulu_and_a_Tale_of_Three_CDNs-slides-20220618.pdf)
-- [presentation recording](https://youtu.be/fZtKxMgGhNQ)
 
 【第35周----2022.7.3 崔晨昊】
 - Li S, Xie R, Zhu Y, et al. User-Centric Conversational Recommendation with Multi-Aspect User Modeling[J]. arXiv preprint arXiv:2204.09263, 2022.
@@ -301,3 +300,22 @@ This paper also discussed the business model of ad injection of access points an
 文章提出了一个端到端的神经框架：FATE，且在其中融入朋友关系、用户交互、用户行为这三个重要因素，从而对用户在社交网络中的参与度进行可解释性预测。
 FATE主要有friendship module，temporal module、user engagement score generation这三个部分。friendship module完成对社交网络和user graph中的用户交互进行建模，并生成对应包含每个时间段和用户行为的表示。temporal module基于tensor-based LSTM(tLSTM)捕获每个图表示中的时序关系。user engagement score generation这部分根据tLSTM输出的结果使用混合注意力机制调节用户参与度预测结果，同时还联合重要性向量作为解释。因为从全局的角度更能理解不同特征的重要性，文章将用户参与度的全局解释作为问题，采用Expectation–Maximization（EM）的方法去学习用户行为、时序关系对用户参与度的贡献。
 最后，FATE相比目前最前沿的方法，降低了大约10%的错误率，减少了20%的运行时间。同时也分别对上述三个重要因素评分与用户行为之间的关系，从而对FATE可解释性进行了说明。
+
+### [Week 41 - Agu 14, 2022 Teddy Xinyuan Chen]
+- Mengting Diao, Zhongbao Zhang, Sen Su, Shuai Gao, and Huafeng Cao. 2020. UPON: User Profile Transferring across Networks. In Proceedings of the 29th ACM International Conference on Information &amp; Knowledge Management (CIKM '20). Association for Computing Machinery, New York, NY, USA, 265–274. https://doi.org/10.1145/3340531.3411964
+- Notes
+  - UPON is a GAN model consisting:
+    - 2 GCN generators that take user attributes and relationships and output user representations
+    - A discriminator to classify the user representations generated from the 2 generators
+  - The idea is to create a user representation of network A that can be used for transfer learning on network B
+- Contrib
+  - To the best of our knowledge, this is the frst attempt to
+solve the user profiling problem from the transfer learning
+perspective.
+  - We propose a novel framework named User Profile transfer.
+ring acrOss Networks (UPON). In this framework, there are
+two novel models alternately optimized, called GCN-CDAM
+and DWAL.
+  - We evaluate our approach against several baselines on real
+world datasets and demonstrate evident superiority of the
+proposed UPON framework.
