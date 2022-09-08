@@ -321,6 +321,6 @@ world datasets and demonstrate evident superiority of the
 proposed UPON framework.
 
 【第42周----2022.9.8 阮辉】
-- Chuizheng Meng, Sirisha Rambhatla, Yan Liu: Cross-Node Federated Graph Neural Network for Spatio-Temporal Data Modeling. KDD 2021: 1202-1211
+- Jaemin Shin, Yuanchun Li, Yunxin Liu, Sung-Ju Lee: FedBalancer: data and pace control for efficient federated learning on heterogeneous clients. MobiSys 2022: 436-449
 
 本文主要是针对联邦学习中存在的两大异构问题做出了优化，一个是数据异构，另一个是硬件异构。硬件异构导致不同的参与方完成本地数据训练的时间不同，同步更新时不得不设置一个deadline来忽略训练时间以及传输时间过慢的client。为了更好地利用每个用户的数据，本文考虑了sample selection的方法对每个client本地数据进行择优选取，在满足deadline的要求下选择出最合适的数据来进行本地训练。选取数据的策略基于数据正向传递得到的loss，loss越大说明对模型的影响越大。本文设定了两个参数ddl_R和l_R,R为通信轮次，根据两个参数进行数据选取。ddl_R是每次通信时优化的deadline时间，它是基于本文提出的deadline efficiency来进行选取的，不同于之前的方法只采用固定值。在两种优化方法下，本文的框架在cv、nlp和HAR任务中都体现了效率和accuracy最优性。
