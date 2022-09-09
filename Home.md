@@ -320,7 +320,13 @@ and DWAL.
 world datasets and demonstrate evident superiority of the
 proposed UPON framework.
 
-【第42周----2022.9.8 阮辉】
+【第42周----2022.08.28 高敏】
+- Benson A R, Abebe R, Schaub M T, et al. Simplicial closure and higher-order link prediction[J]. Proceedings of the National Academy of Sciences, 2018, 115(48): E11221-E11230.
+
+这篇工作通过对高阶网络结构特征（包括边密度、平均度以及开三角形比例）进行分析，发现这些基于egonet的局部特征能够区分不同领域的数据集，在此基础上，作者近一步研究了高阶网络结构的动态演化过程，定义了单纯形闭包事件，为高阶网络结构分析和时序特性的研究奠定了基石。此外，作者进一步发现边密度以及强关联对单纯形闭包事件的积极促进作用。在此基础上，作者进一步开启了高阶链路预测问题的研究，为评估任何高阶数据集上的结构演化提供了普适性的方法论。另外，这里附上该工作中用到的数据https://www.cs.cornell.edu/~arb/data/和代码链接https://github.com/arbenson/ScHoLP-Tutorial。
+
+
+【第43周----2022.9.8 阮辉】
 - Jaemin Shin, Yuanchun Li, Yunxin Liu, Sung-Ju Lee: FedBalancer: data and pace control for efficient federated learning on heterogeneous clients. MobiSys 2022: 436-449
 
 本文主要是针对联邦学习中存在的两大异构问题做出了优化，一个是数据异构，另一个是硬件异构。硬件异构导致不同的参与方完成本地数据训练的时间不同，同步更新时不得不设置一个deadline来忽略训练时间以及传输时间过慢的client。为了更好地利用每个用户的数据，本文考虑了sample selection的方法对每个client本地数据进行择优选取，在满足deadline的要求下选择出最合适的数据来进行本地训练。选取数据的策略基于数据正向传递得到的loss，loss越大说明对模型的影响越大。本文设定了两个参数ddl_R和l_R,R为通信轮次，根据两个参数进行数据选取。ddl_R是每次通信时优化的deadline时间，它是基于本文提出的deadline efficiency来进行选取的，不同于之前的方法只采用固定值。在两种优化方法下，本文的框架在cv、nlp和HAR任务中都体现了效率和accuracy最优性。
