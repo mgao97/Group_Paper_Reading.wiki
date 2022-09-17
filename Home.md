@@ -330,3 +330,12 @@ proposed UPON framework.
 - Jaemin Shin, Yuanchun Li, Yunxin Liu, Sung-Ju Lee: FedBalancer: data and pace control for efficient federated learning on heterogeneous clients. MobiSys 2022: 436-449
 
 本文主要是针对联邦学习中存在的两大异构问题做出了优化，一个是数据异构，另一个是硬件异构。硬件异构导致不同的参与方完成本地数据训练的时间不同，同步更新时不得不设置一个deadline来忽略训练时间以及传输时间过慢的client。为了更好地利用每个用户的数据，本文考虑了sample selection的方法对每个client本地数据进行择优选取，在满足deadline的要求下选择出最合适的数据来进行本地训练。选取数据的策略基于数据正向传递得到的loss，loss越大说明对模型的影响越大。本文设定了两个参数ddl_R和l_R,R为通信轮次，根据两个参数进行数据选取。ddl_R是每次通信时优化的deadline时间，它是基于本文提出的deadline efficiency来进行选取的，不同于之前的方法只采用固定值。在两种优化方法下，本文的框架在cv、nlp和HAR任务中都体现了效率和accuracy最优性。
+
+### [Week 44 - Sept 17, 2022 Teddy Xinyuan Chen]
+- [Let's Wait Awhile: How Temporal Workload Shifting Can Reduce Carbon Emissions in the Cloud (Middleware '20)](https://dl.acm.org/doi/10.1145/3464298.3493399)
+- Contrib
+    - we identify and categorize different characteristics of timeshiftable workloads in data centers.
+    - we define a methodology for estimating the regional carbon intensity of the public power grid using electricity production and inter-regional power flow data.
+    - we analyze the carbon-saving potential of temporal workload shifting in four regions, namely Germany, Great Britain, France, and California.
+    - we experimentally evaluate two scenarios via simulation, examining the impact of time constraints, scheduling strategies, and the accuracy of forecasts.
+    - we make all data sets and code used for the analysis and experiments of this paper publicly available.
