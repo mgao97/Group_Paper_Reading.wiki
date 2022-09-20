@@ -339,3 +339,10 @@ proposed UPON framework.
     - we analyze the carbon-saving potential of temporal workload shifting in four regions, namely Germany, Great Britain, France, and California.
     - we experimentally evaluate two scenarios via simulation, examining the impact of time constraints, scheduling strategies, and the accuracy of forecasts.
     - we make all data sets and code used for the analysis and experiments of this paper publicly available.
+
+【第45周----2022.9.20 高敏】
+- Yoon S, Song H, Shin K, et al. How much and when do we need higher-order information in hypergraphs? a case study on hyperedge prediction[C]//Proceedings of The Web Conference 2020.
+
+本文主要尝试回答了两个问题：一个问题是超图中的高阶信息对性能的影响（也就是说有多少高阶信息就够了）；另一个问题是何时需要使用超图中的高阶信息。为了回答这两个问题，作者首先提供了一种称为n-projected graph(n阶投影图)的方法，该方法通过一种投影简化机制，不断生成新的高阶图并用这些新生成的高阶图表示对应阶的高阶信息。在此基础上，作者拿这些高阶信息当作input，将超边预测作为预测任务，在来自8个领域的15个数据集上进行试验。对于超边预测问题，首先需要在原始超图中溢出部分超边，然后构造要预测的候选集合（正超边集合和负超边集合，其中，正超边集合从已有的超边中进行选择，而负超边集合则由超图中的节点进行构造，而且要保证负超边集合合真实超图中的超边集合交集为空），训练测试集合对半划分。实验结果有几个发现：
+1. 整体来考虑，高阶信息对超边预测有很大贡献，特别地，3阶信息可以实现很不错的结果，随着阶级数的增加，预测效果的收益在不断减少；
+2. 在不同网络上有些高阶信息表现存在差异。=》有些高阶信息可能是多余的/高阶信息和2阶信息共享信息很少。作者近一步探究3阶信息的一个冗余程度，分析了边密度和由2阶到3阶增益的相关性，发现相关性很低（0.22）；针对如何度量2阶和3阶的共享信息，作者分别计算了两者之间的互信息和条件熵与由2阶到3阶增益的相关性，发现互信息为-0.33，条件熵为0.67，这也就一步说明在已知2阶信息的前提下，新增3阶信息所带来的增益还是比较可观的，从而也就说明2阶和3阶所共享的信息是比较少的。这也进一步验证了高阶信息的不可或缺性。
