@@ -331,6 +331,19 @@ proposed UPON framework.
 
 本文主要是针对联邦学习中存在的两大异构问题做出了优化，一个是数据异构，另一个是硬件异构。硬件异构导致不同的参与方完成本地数据训练的时间不同，同步更新时不得不设置一个deadline来忽略训练时间以及传输时间过慢的client。为了更好地利用每个用户的数据，本文考虑了sample selection的方法对每个client本地数据进行择优选取，在满足deadline的要求下选择出最合适的数据来进行本地训练。选取数据的策略基于数据正向传递得到的loss，loss越大说明对模型的影响越大。本文设定了两个参数ddl_R和l_R,R为通信轮次，根据两个参数进行数据选取。ddl_R是每次通信时优化的deadline时间，它是基于本文提出的deadline efficiency来进行选取的，不同于之前的方法只采用固定值。在两种优化方法下，本文的框架在cv、nlp和HAR任务中都体现了效率和accuracy最优性。
 
+【第44周----2022.9.12 叶波甸】
+- Liu, Yuxin, et al. "Vronicle: verifiable provenance for videos from mobile devices." Proceedings of the 20th Annual International Conference on Mobile Systems, Applications and Services. 2022
+文章为了解决用户如何确定视频来源真实性的问题提出了Vronicle的解决方案，该方案的核心特点是使用TEE来捕获视频帧和对视频帧进行后处理，使用固定功能的后处理单元验证来源信息，用生成的来源信息帮助验证视频的正确性。该方案被验证十分适合非实时场景并发现其在服务器上运行比在本地取得了更好的效果。
+
+* 之前有关图像/视频来源认证的工作存在的两大主要问题是来源信息的粒度太粗以及性能太差。且目前关于虚假视频的侦测主要依靠content analysis，但这种方案的正确性低且会随着deepfake技术的发展越来越低。目前主流的方法是向视频中嵌入来源信息（provenance information），这也是本文重点关注的方法。
+
+*   Vronicle由三个部分组成：带有摄像机的移动设备、视频后处理、视频消费者。其大致工作流程是让带有摄像机的移动设备用于获取视频与初始来源信息、然后视频后处理是向视频帧应用过滤器并向来源信息添加每个过滤器的密码认证；最后视频消费者是检查视频应用的过滤器以及对应参数和应用顺序。
+
+*   文章的核心创新是在视频获取和后处理这两个阶段中引入了TEE（Trusted Execution Environments），TEE的好处在于帮助产生细粒度的来源信息且帮助用户认证视频的来源信息；另一个核心贡献是使用固定功能后处理单元，可以将后处理任务分发给单独的TEE，在TEE中执行过滤器的相关操作，这样有利于清晰的功能划分，每个TEE有其对应的分工。且十分方便部署并在服务器上取得了更好的性能。
+
+*    在性能评价方面，文章将饰演场景分为两个不同平台：本地机器和服务器。其中本地使用的TEE是ARM TrustZone，服务器端使用的TEE是Intel SGX。文章分别测试了每个平台下不同后处理执行时间、Vronicle中涉及到的认证开销、与YouTube的性能比较，消费者端的耗时、该方案对电量的消耗情况。最后得出Vronicle虽然因为需要对视频进行认证要消耗比一般视频多的时间，但都处于可接受的范围，且在服务器上部署该功能可以大大提升性能。
+
+
 ### [Week 45 - Sept 17, 2022 Teddy Xinyuan Chen]
 - [Let's Wait Awhile: How Temporal Workload Shifting Can Reduce Carbon Emissions in the Cloud (Middleware '20)](https://dl.acm.org/doi/10.1145/3464298.3493399)
 - Contrib
@@ -339,6 +352,8 @@ proposed UPON framework.
     - we analyze the carbon-saving potential of temporal workload shifting in four regions, namely Germany, Great Britain, France, and California.
     - we experimentally evaluate two scenarios via simulation, examining the impact of time constraints, scheduling strategies, and the accuracy of forecasts.
     - we make all data sets and code used for the analysis and experiments of this paper publicly available.
+
+
 
 【第45周----2022.9.20 高敏】
 - Yoon S, Song H, Shin K, et al. How much and when do we need higher-order information in hypergraphs? a case study on hyperedge prediction[C]//Proceedings of The Web Conference 2020.
