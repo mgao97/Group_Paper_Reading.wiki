@@ -369,3 +369,14 @@ proposed UPON framework.
 
 联邦学习是多个用户参与的活动，很容易面临恶意用户的问题，本文关注的是恶意用户带来的模型中毒问题(model poisoning attack)。过去的工作主要有两类，一类是拜占庭式防御，一类是找出恶意用户并删去。第一类的不足就是无法直接找出恶意用户，在恶意用户规模较大时失效。第二类方面目前还需要引入一个参考数据集，这对于联邦学习很多场景是很难做到的。本文提出的方法FLDetector，基于 Cauchy mean value theorem 得到梯度和参数的转换关系，主要是利用其中的integrated hessian来估计正常的用户梯度更新值，利用预测的梯度更新值和实际梯度更新值来构造Suspicious score，再对Suspicious score进行k-mean分成两类，一类是恶意用户（Suspicious score均值大的），一类是正常用户。
 实验采用了MNIST, CIFAR10, FEMNIST三个图像数据集，分为100个client，结果显示该方法在识别恶意用户上具有优越性。
+
+【第48周----2022.10.11 叶波甸】
+Kouicem, Djamel Eddine, et al. "A decentralized blockchain-based trust management protocol for the internet of things." IEEE Transactions on Dependable and Secure Computing (2020).
+
+文章针对了一个在IoT这一分布式、动态的环境下安全问题，设计了一个基于去中心化区块链的信用管理协议用于IoT。该协议定义了移动智能对象向区块链传播关于服务提供商的信任信息，因此所有对象会对该体系里关于服务提供者全局的视野，从而加速对服务提供商可信的评估，除此之外，该协议可以应对bad-mouthing,ballot-stuffing、cooperative attacks。
+文章提出系统的由fog nodes layer、private blockchain、IoT layer三层组成;IoT layer可以与系统中任何部分交流，fog nodes layer对系统中的信任度进行可靠管理。Blockchain layer存储IoT设备报告的可信度数据。
+* 文章中定义了几个关键信息：loT设备本地拥有对匹配其所需服务的设备有一个trust value，同时也会得到Fog Node提供给它的对这些服务设备的recommendation value，在IoT设备和服务设备交互中对服务的满意度分数D。
+* 文章架构的工作流程分为识别和服务索引；第一步，系统中每个IoT设备和fog nodes都由PKI生成一对公私钥，公钥作为每个结点的标识存储在区块链中，并且其他每个结点可以通过这个公钥识别对方身份。第二步，对于每个可提供服务的设备，都可以将自己的服务注册到离自己最近的fog nodes上，由fog nodes中的distributed hash table(DHT)存储这些提供服务设备的信息。
+* 接下来，文章介绍信任散播结点，在该阶段，每个IoT设备需要向周围最近的fog nodes(防止fog nodes本身也是恶意结点，所以会多传给几个结点）周期性地汇报自己对遇到过的服务提供设备的recommendations value，并且在报告上用自己的私钥进行签名。在fog结点拿到report后，会进行对服务请求者和提供者身份进行校验，然后将所需信息加入区块中，并发送给校验结点进行进一步信息验证，待完成验证后再把该区块加入区块链中。
+* 接下来，文章介绍其提出的共识机制，当验证结点收到验证请求并对收到的报告进行验证成功后，会发出一个pre-vote message给其他验证结点，一旦验证结点收到超过2/3*log(n)个pre-vote message，那么就进入pre-commit阶段，该验证结点会对区块链中每个参与者广播一个pre-commit message，同上收到一旦收到超2/3*log(n)个结点的信息，每个在区块链中的结点就会提交一个区块到区块链中。
+* 最后，在实验中，文章的方法相比baselines，在时间复杂度上有明显的优势，比如在communication中，其复杂度为O(1)，而其他baselines都是O(1)。且在应对典型的攻击方式时展现出明显的优势，在侦查恶意结点过程中展示出几乎100%的成功率。
