@@ -371,6 +371,7 @@ proposed UPON framework.
 实验采用了MNIST, CIFAR10, FEMNIST三个图像数据集，分为100个client，结果显示该方法在识别恶意用户上具有优越性。
 
 【第48周----2022.10.11 叶波甸】
+
 Kouicem, Djamel Eddine, et al. "A decentralized blockchain-based trust management protocol for the internet of things." IEEE Transactions on Dependable and Secure Computing (2020).
 
 文章针对了一个在IoT这一分布式、动态的环境下安全问题，设计了一个基于去中心化区块链的信用管理协议用于IoT。该协议定义了移动智能对象向区块链传播关于服务提供商的信任信息，因此所有对象会对该体系里关于服务提供者全局的视野，从而加速对服务提供商可信的评估，除此之外，该协议可以应对bad-mouthing,ballot-stuffing、cooperative attacks。
