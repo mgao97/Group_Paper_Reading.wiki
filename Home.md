@@ -382,7 +382,7 @@ Kouicem, Djamel Eddine, et al. "A decentralized blockchain-based trust managemen
 * 接下来，文章介绍其提出的共识机制，当验证结点收到验证请求并对收到的报告进行验证成功后，会发出一个pre-vote message给其他验证结点，一旦验证结点收到超过2/3*log(n)个pre-vote message，那么就进入pre-commit阶段，该验证结点会对区块链中每个参与者广播一个pre-commit message，同上收到一旦收到超2/3*log(n)个结点的信息，每个在区块链中的结点就会提交一个区块到区块链中。
 * 最后，在实验中，文章的方法相比baselines，在时间复杂度上有明显的优势，比如在communication中，其复杂度为O(1)，而其他baselines都是O(1)。且在应对典型的攻击方式时展现出明显的优势，在侦查恶意结点过程中展示出几乎100%的成功率。
 
-### [Week 49 - Sept 17, 2022 Teddy Xinyuan Chen]
+### [Week 49 - Oct 23, 2022 Teddy Xinyuan Chen]
 - [Network topology design at 27,000 km/hour (CoNEXT '19)](https://dl.acm.org/doi/10.1145/3359989.3365407)
 - Contrib
   - We frame the problem of inter-satellite topology design for
