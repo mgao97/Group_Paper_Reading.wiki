@@ -362,7 +362,10 @@ proposed UPON framework.
 1. 整体来考虑，高阶信息对超边预测有很大贡献，特别地，3阶信息可以实现很不错的结果，随着阶级数的增加，预测效果的收益在不断减少；
 2. 在不同网络上有些高阶信息表现存在差异。=》有些高阶信息可能是多余的/高阶信息和2阶信息共享信息很少。作者近一步探究3阶信息的一个冗余程度，分析了边密度和由2阶到3阶增益的相关性，发现相关性很低（0.22）；针对如何度量2阶和3阶的共享信息，作者分别计算了两者之间的互信息和条件熵与由2阶到3阶增益的相关性，发现互信息为-0.33，条件熵为0.67，这也就一步说明在已知2阶信息的前提下，新增3阶信息所带来的增益还是比较可观的，从而也就说明2阶和3阶所共享的信息是比较少的。这也进一步验证了高阶信息的不可或缺性。
 
+【第46周----2022.10.2 崔晨昊】
+- Manni Wang, Shaohua Ding, Ting Cao, Yunxin Liu, and Fengyuan Xu. 2021. AsyMo: Scalable and Efficient Deep-Learning Inference on Asymmetric Mobile CPUs. In The 27th Annual International Conference on Mobile Computing and Networking (ACM MobiCom ’21), October 25–29, 2021, New Orleans, LA, USA. ACM, New York, NY, USA, 14 pages. https://doi.org/10.1145/3447993.3448625
 
+本文主要设计了一个针对移动设备上进行神经网络模型推断的并行计算系统，一方面考虑到了移动设备上处理器计算能力不均匀的问题，另一方面通过合理的任务分割以及调度对矩阵运算进行加速。在任务分割时，需要先离线地训练一个分割模型以适硬件，在任务调度时采用work-stealing等方式来均衡地将任务分配到各个核上。
 
 【第47周----2022.10.9 阮辉】
 - Zaixi Zhang, Xiaoyu Cao, Jinyuan Jia, Neil Zhenqiang Gong: FLDetector: Defending Federated Learning Against Model Poisoning Attacks via Detecting Malicious Clients. KDD 2022: 2545-2555
@@ -406,3 +409,11 @@ about ISL range, network performance can be improved by
 as much as 40%.
   - The code and data used to generate the key results in this
 paper are publicly available 
+
+【第50周----2022.10.29 崔晨昊】
+
+Rui Miao⇤, Lingjun Zhu⇤, Shu Ma, Kun Qian, Shujun Zhuang, Bo Li, Shuguang Cheng, Jiaqi Gao, Yan Zhuang, Pengcheng Zhang, Rong Liu, Chao Shi, Binzhang Fu, Jiaji Zhu, Jiesheng Wu, Dennis Cai, Hongqiang Harry Liu. 2022. From Luna to Solar: The Evolutions of the Compute-to-Storage Networks in Alibaba Cloud. In ACM SIGCOMM 2022 Conference (SIGCOMM ’22), August 22–26, 2022, Amsterdam, Netherlands. ACM, New York, NY, USA, 14 pages. https: //doi.org/10.1145/3544216.3544238
+
+- 本文由阿里云团队编写，主要介绍了过去他们在弹性数据网络设计方面的尝试和经验。
+- LUNA在原本网络设计架构的基础上，借助mTPC的设计，将TPC栈从内核空间移动到用户空间，减小了TCP在CPU上的开销。SA逐渐成为性能的瓶颈。
+- SOLAR将网络与硬件融合，利用FPGA等可编程硬件，将SA、TCP等功能模块卸载到硬件电路上(TCP转成UDP)，进一步减小了CPU的负载(一起构成DPU)。另外，将网络处理移交硬件的同时也减少了PCIe的访问次数。在网络设计上，SOLAR将网络包与数据块相结合，一个网络包就对应于一个block，因此也减少了buffer维护的开销(失序到达不影响)。
