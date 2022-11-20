@@ -425,3 +425,11 @@ Jin D, Gong Y, Wang Z, et al. Graph Neural Network for Higher-Order Dependency N
 - 普通网络更多刻画的是节点和节点之间的关系，具有马尔可夫特性，而高阶网络刻画多个节点之间的交互关系，高阶依赖网络更侧重于做进一步回溯，因此刻画的信息会更完整；
 - 本文提出两种在高阶依赖网络上开展图学习的方法： 一种是分两阶段进行（构建一阶网络和高阶网络，然后把高阶网络作为输入，节点本身和依赖节点采用平均聚合方式）；另一种是端到端方式（以一阶网络作为输入，高阶依赖关系作为邻居信息聚合的指导，也就是说在聚合邻居信息时，只聚合具有高阶依赖关系的邻居，这是A用的是基于高阶依赖关系的邻接矩阵）；
 - 本文在三个时序数据集上做链路预测任务，AUC和F1-score为评估指标，实验发现第一种方法的效果最好，因为这种方法本质上实现了低阶信息和高阶依赖信息的有效融合。
+
+### [Week ? - Nov 16, 2022 Teddy Xinyuan Chen]
+**One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
+_Milan Stute, David Kreitschmann, Matthias Hollick_
+* 通过逆向工程找到AWDL的实现原理。
+* 进行实验测试AWDL各流程的性能，包括Master election, sync performance和channel activity。
+* 基于实验，分析AWDL实现的各项性能指标，指出其在安全性上的不足。
+* 发布面向AWDL的Wireshark dissector。
