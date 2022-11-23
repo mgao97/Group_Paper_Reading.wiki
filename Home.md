@@ -426,6 +426,14 @@ Jin D, Gong Y, Wang Z, et al. Graph Neural Network for Higher-Order Dependency N
 - 本文提出两种在高阶依赖网络上开展图学习的方法： 一种是分两阶段进行（构建一阶网络和高阶网络，然后把高阶网络作为输入，节点本身和依赖节点采用平均聚合方式）；另一种是端到端方式（以一阶网络作为输入，高阶依赖关系作为邻居信息聚合的指导，也就是说在聚合邻居信息时，只聚合具有高阶依赖关系的邻居，这是A用的是基于高阶依赖关系的邻接矩阵）；
 - 本文在三个时序数据集上做链路预测任务，AUC和F1-score为评估指标，实验发现第一种方法的效果最好，因为这种方法本质上实现了低阶信息和高阶依赖信息的有效融合。
 
+【第52周----2022.11.13 阮辉】
+- Zhen Wang, Weirui Kuang, Yuexiang Xie, Liuyi Yao, Yaliang Li, Bolin Ding, Jingren Zhou: FederatedScope-GNN: Towards a Unified, Comprehensive and Efficient Package for Federated Graph Learning. KDD 2022: 4110-4120
+
+- 联邦学习是在CV和NLP领域发挥了很多作用，但在图学习任务中的研究还比较少。目前的联邦学习框架或者说库没有支持GNN的。做图联邦学习缺乏统一的库，会增加不必要的开发和研究成本。其中的GraphDataZoo可以方便研究者对图数据进行分割，GNNModelZoo可以方便的提供sota算法，便于快速搭建实验。
+- FGL的特殊在于：一般的模型联邦学习只需要交换模型参数，GNN还需要交换node embedding和neighbor信息。有更大的隐私风险和计算压力。
+- 本文实现了一个FGL软件包，FS-G，以促进FGL的研究和应用。利用FS-G，FGL算法可以以统一的方式表示，根据全面和统一的基准进行验证，并进一步有效地调优。同时，FS-G提供了丰富的插件攻击和防御工具，来评估感兴趣的FGL算法的隐私泄漏水平。
+- 本文利用FS-G库进行了node-level, link-level和graph-level三个层面的实验，特别是在graph-level的实验中，出现了fedavg不如local训练的结果，因为noniid问题严重
+
 ### [Week ? - Nov 16, 2022 Teddy Xinyuan Chen]
 **One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
 _Milan Stute, David Kreitschmann, Matthias Hollick_
