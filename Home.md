@@ -441,3 +441,10 @@ _Milan Stute, David Kreitschmann, Matthias Hollick_
 * 进行实验测试AWDL各流程的性能，包括Master election, sync performance和channel activity。
 * 基于实验，分析AWDL实现的各项性能指标，指出其在安全性上的不足。
 * 发布面向AWDL的Wireshark dissector。
+
+【第55周----2022.11.30 高敏】
+Zhenyu Hou, Xiao Liu, Yukuo Cen, Yuxiao Dong, Hongxia Yang, Chunjie Wang, and Jie Tang. GraphMAE: Self-Supervised Masked Graph Autoencoders. In Proceedings of the Twenty-Eighth ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD'22)
+
+- 这篇工作主要是在图自编码器模型上作了改进，也验证了生成式学习对于自监督学习方式还是有一定用武之地。模型上的改进主要有三点：首先，针对编码器部分，作者采用mask技术来对输入的图做处理，然后将mask后的图输入编码器部分，此外，作者考虑直接生成的节点特征而不是连边概率；其次，针对解码器部分，作者首先采用GNN结构取代原来的MLP方式，变成和编码器类似的结构，然后采用re-mask技术对图上的节点再次mask；最后，作者修改loss为放缩余弦loss而不是通用的MSE；
+- 作者在节点分类、图分类和分子性质预测上得到较好的实验效果，验证了模型的有效性，同时也做了消融实验验证了不同的模块的作用；
+- 该工作的特色：在graph auto-encoders 上加mask，然后修改Decoder为GNN和loss的修改，可能会和Bert,MAE有类似的影响力；
