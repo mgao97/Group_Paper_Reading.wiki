@@ -434,6 +434,22 @@ Jin D, Gong Y, Wang Z, et al. Graph Neural Network for Higher-Order Dependency N
 - 本文实现了一个FGL软件包，FS-G，以促进FGL的研究和应用。利用FS-G，FGL算法可以以统一的方式表示，根据全面和统一的基准进行验证，并进一步有效地调优。同时，FS-G提供了丰富的插件攻击和防御工具，来评估感兴趣的FGL算法的隐私泄漏水平。
 - 本文利用FS-G库进行了node-level, link-level和graph-level三个层面的实验，特别是在graph-level的实验中，出现了fedavg不如local训练的结果，因为noniid问题严重
 
+【第53周----2022.11.18 叶波甸】
+- Gao Y, Feng Y, Ji S, et al. HGNN $^+ $: General Hypergraph Neural Networks[J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2022.
+-背景：一方面，现实世界中的数据相关性远远超过了成对的相关性，这不能用平面图很好地建模。例如，社交网络中的用户可能有不同的属性，这些用户之间的相关性可能以组的方式存在，例如，几个用户可能共享相同的爱好或被调用在同一事件中。简单图的另一个局限性是它的多模态/多类型真实数据建模能力较弱。例如，社交网络中的微博数据可能包含时间、图像、表情符号甚至视频，这些信息它们之间有社交联系。且考虑到多模态/多类型数据表示的相关性，传统的基于GNN的方法需要在学习阶段整合多个图，并探索相关性多模态/多类型数据中的相关性成为一项具有挑战性的任务。
+-文章的贡献在于：
+1.介绍了四种类型的数据相关性生成方法，并提出了一种自适应的超边缘融合策略来生成整体超图，引入了空间域中的超图卷积来学习表示。
+2.在9个数据集上的实验和与最先进的方法的比较证明了文章所提出的方法的有效性，结果和数学讨论表明，所提出的框架能够实现新的最先进的性能，特别是当没有明确的数据相关性。
+3.提出了一个超图工具包THU-DeepHyperGraph被发布供公众使用。
+- HGNN+框架，旨在为对给定的原始数据的表示学习提供一个一般的框架。
+它包括两个部分：超图建模和超图卷积。
+**超图建模**：可用数据被用于生成高阶相关性，而这种相关性由超图表示。文章中定义了三类超边组：pairwise edge(成对边)、特征空间中的k-Hop与邻居。在这个过程中，将生成所有这些类型的超边缘组（如果可用），并连接到一个超图中，用于数据相关建模。
+**超图卷积**：这些卷积过程可以利用来自高阶相关数据和多模态数据的信息来生成更好的表示。
+
+
+
+
+
 ### [Week ? - Nov 16, 2022 Teddy Xinyuan Chen]
 **One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
 _Milan Stute, David Kreitschmann, Matthias Hollick_
