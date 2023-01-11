@@ -464,3 +464,18 @@ Zhenyu Hou, Xiao Liu, Yukuo Cen, Yuxiao Dong, Hongxia Yang, Chunjie Wang, and Ji
 - 这篇工作主要是在图自编码器模型上作了改进，也验证了生成式学习对于自监督学习方式还是有一定用武之地。模型上的改进主要有三点：首先，针对编码器部分，作者采用mask技术来对输入的图做处理，然后将mask后的图输入编码器部分，此外，作者考虑直接生成的节点特征而不是连边概率；其次，针对解码器部分，作者首先采用GNN结构取代原来的MLP方式，变成和编码器类似的结构，然后采用re-mask技术对图上的节点再次mask；最后，作者修改loss为放缩余弦loss而不是通用的MSE；
 - 作者在节点分类、图分类和分子性质预测上得到较好的实验效果，验证了模型的有效性，同时也做了消融实验验证了不同的模块的作用；
 - 该工作的特色：在graph auto-encoders 上加mask，然后修改Decoder为GNN和loss的修改，可能会和Bert,MAE有类似的影响力；
+
+【第57周----2022.12.12 叶波甸】
+Huang, Xuanwen, et al. "How Powerful are Interest Diffusion on Purchasing Prediction: A Case Study of Taocode." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2021.
+本文从 Taocode（一种特殊的文本编码，用户可以用其进行产品有关信息分享） 出发，利用该信息理解用户之间的社会关系。
+
+文章认为：用户购买商品的行为一般是出两种动机，一是出于自身的需要，二是被亲近的朋友推荐，在这种情况下即使没有紧急的需要也会促进其购买该商品。
+因此这篇文章主要从 information diffusion 这一角度研究网购预测的问题，且文章将朋友与朋友间的传播用 ‘interest diffusion’ 来表示。
+文章的贡献：
+* 提出了一个对在线网购平台中的商品共享进行大规模分析，以淘宝中的Taocode为例。
+* 对1亿条Taocode共享数据进行综合分析，描述了几个商品兴趣传播在淘宝社交网络上的隐含特征。
+* 设计了一个端到端框架：InfNet,进行购买预测。实验表明了他们用于捕获用户对不同商品和兴趣传播动态的多层序列和图注意力机制是有效的。
+文章的输入是一个 user-item pair，输出是利用在给定时间跨度内的兴趣扩散网络序列，因此文章的做法是根据购买和Taocode扩散历史来估计用户购买该产品的可能性文章从共1亿的Taocode共享记录中采样，然后从不同时间步长的Taocode记录中构建兴趣扩散网络:在每个时间跨度内都有一个唯一的扩散网络，其中每个节点代表一个用户，两个节点之间的有向边表示淘码共享关系。此外，网络结构的动态揭示了信息在边之间的扩散，这可能反映了用户对不同商品组的购买偏好。
+最后，与最佳baselines方法相比，本文的方法在AUC_PR和AUC_ROC方面分别带来了4.6%和6.3%的平均相对性能增长。
+
+
