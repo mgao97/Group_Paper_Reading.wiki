@@ -465,6 +465,12 @@ Zhenyu Hou, Xiao Liu, Yukuo Cen, Yuxiao Dong, Hongxia Yang, Chunjie Wang, and Ji
 - 作者在节点分类、图分类和分子性质预测上得到较好的实验效果，验证了模型的有效性，同时也做了消融实验验证了不同的模块的作用；
 - 该工作的特色：在graph auto-encoders 上加mask，然后修改Decoder为GNN和loss的修改，可能会和Bert,MAE有类似的影响力；
 
+【第56周----2022.12.07 阮辉】
+Sen Cui, Jian Liang, Weishen Pan, Kun Chen, Changshui Zhang, Fei Wang: Collaboration Equilibrium in Federated Learning. KDD 2022
+
+- 当医院直接进行联邦学习，当与具有非常不同患者群体的医院合作时，模型的性能可能会降低。这是样本分布造成的差异，联邦学习合作不是越多client越好的。
+- 本文提出了collaboration equilibrium ：没有其他的联盟设置可以使任何个人客户受益更多（例如，获得更好的模型性能）。将所有的client看作一张图，将图分割成不重叠的子图，子图里的client进行联邦学习合作每个个体效益最大。基于Pareto optimization为网络中的每个客户端确定必要的协作者，以实现其最大的效用
+
 【第57周----2022.12.12 叶波甸】
 Huang, Xuanwen, et al. "How Powerful are Interest Diffusion on Purchasing Prediction: A Case Study of Taocode." Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval. 2021.
 本文从 Taocode（一种特殊的文本编码，用户可以用其进行产品有关信息分享） 出发，利用该信息理解用户之间的社会关系。
@@ -478,4 +484,8 @@ Huang, Xuanwen, et al. "How Powerful are Interest Diffusion on Purchasing Predic
 文章的输入是一个 user-item pair，输出是利用在给定时间跨度内的兴趣扩散网络序列，因此文章的做法是根据购买和Taocode扩散历史来估计用户购买该产品的可能性文章从共1亿的Taocode共享记录中采样，然后从不同时间步长的Taocode记录中构建兴趣扩散网络:在每个时间跨度内都有一个唯一的扩散网络，其中每个节点代表一个用户，两个节点之间的有向边表示淘码共享关系。此外，网络结构的动态揭示了信息在边之间的扩散，这可能反映了用户对不同商品组的购买偏好。
 最后，与最佳baselines方法相比，本文的方法在AUC_PR和AUC_ROC方面分别带来了4.6%和6.3%的平均相对性能增长。
 
+【第60周----2023.01.07 阮辉】
+Jiayi Chen, Aidong Zhang: FedMSplit: Correlation-Adaptive Federated Multi-Task Learning across Multimodal Split Networks. KDD 2022: 87-96
 
+本文的研究目的是对于多模态数据进行联邦学习时，参与的设备可能缺失一些模态数据，这就会出现不同结构的模型进行联邦学习的现象。
+本文的贡献在于首次考虑了模态不一致导致的联邦学习问题，采用多任务学习的联邦学习范式来解决该问题。具体的解决方式是让模型一致的client进行联合训练模型，利用client的相似性来对模型聚合时的权重进行调整。为了达到更高效的每个联邦学习轮次的client选择，作者采用了强化学习方法Multi-armed Bandit来选取一部分client进行联邦学习训练。选取策略是越久没选取的client以及loss大的client选取带来的奖励越大。
