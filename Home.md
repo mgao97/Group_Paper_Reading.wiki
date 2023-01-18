@@ -450,7 +450,7 @@ Jin D, Gong Y, Wang Z, et al. Graph Neural Network for Higher-Order Dependency N
 
 
 
-### [Week ? - Nov 16, 2022 Teddy Xinyuan Chen]
+### [Week 54 - Nov 16, 2022 Teddy Xinyuan Chen]
 **One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol**　<br>
 _Milan Stute, David Kreitschmann, Matthias Hollick_
 * 通过逆向工程找到AWDL的实现原理。
@@ -489,3 +489,11 @@ Jiayi Chen, Aidong Zhang: FedMSplit: Correlation-Adaptive Federated Multi-Task L
 
 本文的研究目的是对于多模态数据进行联邦学习时，参与的设备可能缺失一些模态数据，这就会出现不同结构的模型进行联邦学习的现象。
 本文的贡献在于首次考虑了模态不一致导致的联邦学习问题，采用多任务学习的联邦学习范式来解决该问题。具体的解决方式是让模型一致的client进行联合训练模型，利用client的相似性来对模型聚合时的权重进行调整。为了达到更高效的每个联邦学习轮次的client选择，作者采用了强化学习方法Multi-armed Bandit来选取一部分client进行联邦学习训练。选取策略是越久没选取的client以及loss大的client选取带来的奖励越大。
+
+### [Week 61 - Jan 20, 2023 Teddy Xinyuan Chen]
+**That Was Then, This Is Now: A Security Evaluation of Password Generation, Storage, and Autofill in Browser-Based Password Managers**　<br>
+_Sean Oesch & Scott Ruoti_
+- Research finds that app-based and extension-based password managers have improved security compared to five years ago, but residual vulnerabilities still exist.
+- The paper is the first evaluation of password generation in password managers, and found several minor issues and a more serious problem where some generated passwords are vulnerable to online and offline attacks.
+- The work is the most comprehensive evaluation of password manager security to date, studying the largest number of password managers and considering all three stages of the password manager lifecycle.
+- Prior security evaluations of password managers in the literature are now five or more years old, and while many issues identified in these studies have been addressed, there are still problems such as unencrypted metadata, unsafe defaults, and vulnerabilities to clickjacking attacks.
