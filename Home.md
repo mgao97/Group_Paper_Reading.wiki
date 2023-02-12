@@ -497,3 +497,8 @@ _Sean Oesch & Scott Ruoti_
 - The paper is the first evaluation of password generation in password managers, and found several minor issues and a more serious problem where some generated passwords are vulnerable to online and offline attacks.
 - The work is the most comprehensive evaluation of password manager security to date, studying the largest number of password managers and considering all three stages of the password manager lifecycle.
 - Prior security evaluations of password managers in the literature are now five or more years old, and while many issues identified in these studies have been addressed, there are still problems such as unencrypted metadata, unsafe defaults, and vulnerabilities to clickjacking attacks.
+
+【第63周----2023.2.3 高敏】
+Lu B, Gan X, Yang L, et al. Geometer: Graph Few-Shot Class-Incremental Learning via Prototype Representation[C]//Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022: 1152-1161.
+
+这篇工作来自上海交通大学电子工程系的甘小莺教授团队2022年发表在KDD上的文章，针对图小样本类增量学习(GFSCIL)问题，提出了一种新颖方法——Geometer。模型通过寻找最近的类原型预测节点的标签，原型是度量空间(metric space)中表示类的向量。通过几何度量学习，动态调整节点类在度量空间中的原型表示，同时引入Teacher-student 知识蒸馏和有偏抽样，分别缓解增量学习中的灾难性遗忘和不平衡标注问题。在四个公共数据集上的实验表明，作者的模型性能明显优于最先进的基线。
