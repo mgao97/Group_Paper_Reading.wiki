@@ -502,3 +502,8 @@ _Sean Oesch & Scott Ruoti_
 Lu B, Gan X, Yang L, et al. Geometer: Graph Few-Shot Class-Incremental Learning via Prototype Representation[C]//Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022: 1152-1161.
 
 这篇工作来自上海交通大学电子工程系的甘小莺教授团队2022年发表在KDD上的文章，针对图小样本类增量学习(GFSCIL)问题，提出了一种新颖方法——Geometer。模型通过寻找最近的类原型预测节点的标签，原型是度量空间(metric space)中表示类的向量。通过几何度量学习，动态调整节点类在度量空间中的原型表示，同时引入Teacher-student 知识蒸馏和有偏抽样，分别缓解增量学习中的灾难性遗忘和不平衡标注问题。在四个公共数据集上的实验表明，作者的模型性能明显优于最先进的基线。
+
+【第64周----2023.2.12 阮辉】
+Jun Li, Yumeng Shao, Kang Wei, Ming Ding, Chuan Ma, Long Shi, Zhu Han, H. Vincent Poor: Blockchain Assisted Decentralized Federated Learning (BLADE-FL): Performance Analysis and Resource Allocation. IEEE Trans. Parallel Distributed Syst. 33(10): 2401-2415 (2022)
+
+区块链可以用于取代联邦学习中的中心聚合服务器.目前的区块链联邦学习中的区块链和参与联邦学习的用户独立,相当于服务器换成了一条区块链,也会有隐私泄漏的风险.目前的区块链联邦学习的工作缺乏对收敛性能和资源分配的考虑.本文做的工作是把挖矿任务也交给训练模型的用户,即用户即要训练模型又要进行挖矿.同时本文计算了改方法的收敛上界,并用实验结果接近上界.最优化了挖矿和训练两种行为的计算资源分配.同时考虑了lazy clients的情况,考虑了lazy client的存在对性能的影响.
