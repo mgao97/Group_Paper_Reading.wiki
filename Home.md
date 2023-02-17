@@ -507,3 +507,12 @@ Lu B, Gan X, Yang L, et al. Geometer: Graph Few-Shot Class-Incremental Learning 
 Jun Li, Yumeng Shao, Kang Wei, Ming Ding, Chuan Ma, Long Shi, Zhu Han, H. Vincent Poor: Blockchain Assisted Decentralized Federated Learning (BLADE-FL): Performance Analysis and Resource Allocation. IEEE Trans. Parallel Distributed Syst. 33(10): 2401-2415 (2022)
 
 区块链可以用于取代联邦学习中的中心聚合服务器.目前的区块链联邦学习中的区块链和参与联邦学习的用户独立,相当于服务器换成了一条区块链,也会有隐私泄漏的风险.目前的区块链联邦学习的工作缺乏对收敛性能和资源分配的考虑.本文做的工作是把挖矿任务也交给训练模型的用户,即用户即要训练模型又要进行挖矿.同时本文计算了改方法的收敛上界,并用实验结果接近上界.最优化了挖矿和训练两种行为的计算资源分配.同时考虑了lazy clients的情况,考虑了lazy client的存在对性能的影响.
+
+【第65周----2023.2.17 叶波甸】
+Xia, Xin, et al. "Self-supervised hypergraph convolutional networks for session-based recommendation." Proceedings of the AAAI conference on artificial intelligence. Vol. 35. No. 5. 2021.
+会话是指在一个购物事件中购买了多个商品的交易，而session-based recommendation（SBR）侧重于通过使用实时用户来预测下一个商品。由于在这种情况下，用户个人基本信息通常是不可用的。Hypergraph提供了一种自然的方式来捕捉超越成对的关系，且它在SBR方面的潜力仍未被发掘。
+
+文章的贡献如下：
+* 提出了一种新型的双通道超图卷积网络，它可以通过超图建模来捕捉物品之间的配对关系。
+* 创新性地将一个自我监督的任务整合到我们的网络训练中，以加强超图建模并改善推荐任务。
+* 实验表明，文章提出的模型比最先进的基线具有压倒性的优势，并在基准数据集上取得了统计学上的重大改进。
