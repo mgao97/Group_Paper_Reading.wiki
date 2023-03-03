@@ -516,3 +516,13 @@ Xia, Xin, et al. "Self-supervised hypergraph convolutional networks for session-
 * 提出了一种新型的双通道超图卷积网络，它可以通过超图建模来捕捉物品之间的配对关系。
 * 创新性地将一个自我监督的任务整合到我们的网络训练中，以加强超图建模并改善推荐任务。
 * 实验表明，文章提出的模型比最先进的基线具有压倒性的优势，并在基准数据集上取得了统计学上的重大改进。
+
+### [Week 66 - Mar 5, 2023 Teddy Xinyuan Chen]
+
+**GET /out: Automated Discovery of Application-Layer Censorship Evasion Strategies**
+
+* Automated discovery of censorship evasion strategies.
+* Focuses on application-layer censorship evasion.
+* Applied to HTTP and DNS censorship in China, India, Kazakhstan.
+* Discovered 77 unique HTTP and 9 DNS evasion strategies.
+* Strategies easier to deploy than header-only counterparts.
