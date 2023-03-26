@@ -54,3 +54,9 @@ Yin N, Feng F, Luo Z, et al. Dynamic hypergraph convolutional network[C]//2022 I
 
 The proposed DHCN is a promising approach for learning from graph-structured data that can effectively model the dynamics and complexities of such data without the need for retraining.
 
+
+### 【Week 9----2023.3.26 阮辉】
+Zachary Garrett, Zhouyuan Huo, Sergei Shmulyian, Virginia Smith: On Large-Cohort Training for Federated Learning. NeurIPS 2021: 20461-20475
+
+每次联邦学习的用户构成的队伍大小，并非越大越好。 本文讨论是这个队伍大小对联邦学习总的效果的影响。 本文发现:1.队伍太大会影响模型的泛化性。2. 队伍太大太大，并不会带来更好的公平性的提高。3. 队伍太大时带来的效果提升不明显. 4.队伍太大会使出现模型崩溃的可能性提高. 根据这些问题,本文给出了解决方案,比如选取变化的学习率和变化的队伍大小.
+
