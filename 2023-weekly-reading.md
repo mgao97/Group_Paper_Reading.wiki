@@ -60,3 +60,14 @@ Zachary Garrett, Zhouyuan Huo, Sergei Shmulyian, Virginia Smith: On Large-Cohort
 
 每次联邦学习的用户构成的队伍大小，并非越大越好。 本文讨论是这个队伍大小对联邦学习总的效果的影响。 本文发现:1.队伍太大会影响模型的泛化性。2. 队伍太大太大，并不会带来更好的公平性的提高。3. 队伍太大时带来的效果提升不明显. 4.队伍太大会使出现模型崩溃的可能性提高. 根据这些问题,本文给出了解决方案,比如选取变化的学习率和变化的队伍大小.
 
+### [Week 11 - 4/8 Teddy Xinyuan Chen]
+**Parameter-efficient fine-tuning of large-scale pre-trained language models**　<br>
+
+https://www.nature.com/articles/s42256-023-00626-4
+
+Key findings and innovations of this study:
+
+- Proposed optimization and optimal control frameworks for parameter-efficient fine-tuning of large-scale pre-trained language models
+- Conducted experiments to study efficiency of delta-tuning from memory and computation perspectives
+- Studied zero-shot transferring performance of four delta-tuning methods using T5BASE
+- Examined results of combining different delta-tuning methods
