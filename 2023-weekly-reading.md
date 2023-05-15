@@ -71,3 +71,11 @@ Key findings and innovations of this study:
 - Conducted experiments to study efficiency of delta-tuning from memory and computation perspectives
 - Studied zero-shot transferring performance of four delta-tuning methods using T5BASE
 - Examined results of combining different delta-tuning methods
+
+### 【Week ----2023.2.17 叶波甸】
+Trautwein, Dennis, et al. "Design and evaluation of IPFS: a storage layer for the decentralized web." Proceedings of the ACM SIGCOMM 2022 Conference. 2022.
+文章贡献:
+1. 介绍了IPFS的设计和实现，详细说明了它如何大规模地发布和检索。
+2. 提出了三种互补的测量方法，为IPFS网络的部署、使用和性能提供有利条件。由于没有单个实体操作整个IPFS，文章使用这些技术跨多个维度量化IPFS。并且文章公开了数据集和工具
+3. 我们利用上述方法来评估IPFS的部署成功程度。文章发现，IPFS基础设施已经部署在超过2700个自治系统中，跨越464 k个IP地址。这覆盖了152个国家，其中大多数托管在美国和中国。文章进一步观察到客户的广泛使用，仅在一天内就从一个优势位置检索了710万个内容。
+4. 最后，提出了一个对IPFS的性能评价，表明尽管IPFS中的内容检索比直接HTTP访问要慢，但对于许多用例，延迟仍然是合理的。例如，3/4的从欧洲检索到的时间不到2秒。这包括查找内容主机和获取一个0.5 MB的文件。为了提高性能，文章展示了如何引入网关caching可以大大减少检索延迟，76 %的请求在250 ms以下被服务。
