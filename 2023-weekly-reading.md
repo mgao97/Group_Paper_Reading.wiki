@@ -80,6 +80,13 @@ Trautwein, Dennis, et al. "Design and evaluation of IPFS: a storage layer for th
 3. 我们利用上述方法来评估IPFS的部署成功程度。文章发现，IPFS基础设施已经部署在超过2700个自治系统中，跨越464 k个IP地址。这覆盖了152个国家，其中大多数托管在美国和中国。文章进一步观察到客户的广泛使用，仅在一天内就从一个优势位置检索了710万个内容。
 4. 最后，提出了一个对IPFS的性能评价，表明尽管IPFS中的内容检索比直接HTTP访问要慢，但对于许多用例，延迟仍然是合理的。例如，3/4的从欧洲检索到的时间不到2秒。这包括查找内容主机和获取一个0.5 MB的文件。为了提高性能，文章展示了如何引入网关caching可以大大减少检索延迟，76 %的请求在250 ms以下被服务。
 
+### 【Week ----2023.5.04 阮辉】
+Zachary Garrett, Zhouyuan Huo, Sergei Shmulyian, Virginia Smith: On Large-Cohort Training for Federated Learning. NeurIPS 2021: 20461-20475
+
+大模型不断取得耀眼的成绩并飞速发展，Chat-GPT的出现更是证明了这一点.训练大模型的开销非常大：训练GPT3-175B需要3.6K Petaflops-days，在AWS云服务中消耗这么多算力需要400万美元.目前SOTA的训练大模型的方法局限于高速和同质化（fast, homogeneous）的数据中心网络.目前有一些分布式训练模型的方法，分布式训练可以大大减少成本（能耗成本，HVAC指空调调节系统）开销.但是目前的分布式训练研究只是局限于数据并行（data parallelism），但大模型还需要模型并行，因为参数超出了单个机器的能力上限.本文研究的是在异质化的网络环境中（低带宽，高延迟）有效地进行大模型分布式训练。提出一种先进的排序算法，将大模型计算任务最优化排序进行处理，最小化成本.
+详细可见https://blog.csdn.net/weixin_42649288/article/details/130490481?spm=1001.2014.3001.5502
+
+
 ### 【Week ----2023.5.13 叶波甸】
 Xu, Yang, et al. "Adaptive control of local updating and model compression for efficient federated learning." IEEE Transactions on Mobile Computing (2022)
 在网络边缘产生的数据可以通过利用边缘计算（EC）的范式进行本地处理。在边缘计算的帮助下，联邦学习（FL）已经成为在本地分布式数据上进行分布式机器学习的一种实用和流行的方法。然而，联邦学习面临着三个关键的挑战，即资源约束、系统异质性和边缘计算的上下文动态，为了解决这些挑战，文章提出了一种训练效率高的FL方法，称为FedLamp，通过在资源受限的EC系统中通过优化资源中的局部更新频率和模型压缩率来实现。
