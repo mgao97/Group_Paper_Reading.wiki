@@ -94,3 +94,12 @@ Xu, Yang, et al. "Adaptive control of local updating and model compression for e
 1. 文章设计了一个高效的FL方法:FedLamp，整合了对本地更新和模型压缩的自适应控制，从而更好的克服资源受限的边缘系统中的系统异构性和上下文动态。
 2. 文章理论上分析了模型收敛率并获得了本地更新频率和模型压缩率的收敛上界。在此基础上，我们提出了一种控制算法，该算法自适应地确定不同边缘节点的不同和适当的局部更新频率和模型压缩比，从而降低等待时间，提高训练效率。
 3. 通过广泛的仿真和实验实验，对FedLamp的性能进行了评价。评价结果表明，与基线相比，FedLamp在达到测试精度约为52%的时候，可降低63%的流量开销和完成时间。
+
+
+### 【Week ---- 2023.5.27 高敏】
+Cai, L., Chen, Z., Luo, C., Gui, J., Ni, J., Li, D., & Chen, H. (2021, October). Structural temporal graph neural networks for anomaly detection in dynamic graphs. In Proceedings of the 30th ACM international conference on Information & Knowledge Management (pp. 3747-3756).
+提出一种动态图上异常连边检测的方法StrGNN，该方法重点关注目标节点的子图变化，因此首先对每张时序图提取k-hop子图结构，然后采用图池化操作学习到对应子图的embedding，然后利用GRU来融入时序信息，最后对连边异常与否进行二分类预测。
+文章贡献：
+1. 提出一种动态图上异常连边检测的方法StrGNN;
+2. StrGNN是一种端到端学习的方法，该方法重点捕获子图结构的变化；
+3. 所提方法在6个benchmark数据集上进行了试验验证并优于SOTA。
