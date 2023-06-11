@@ -103,3 +103,8 @@ Cai, L., Chen, Z., Luo, C., Gui, J., Ni, J., Li, D., & Chen, H. (2021, October).
 1. 提出一种动态图上异常连边检测的方法StrGNN;
 2. StrGNN是一种端到端学习的方法，该方法重点捕获子图结构的变化；
 3. 所提方法在6个benchmark数据集上进行了试验验证并优于SOTA。
+
+### 【Week ---- 2023.6.11 阮辉】
+Shohreh Deldari, Daniel V. Smith, Hao Xue, Flora D. Salim: Time Series Change Point Detection with Self-Supervised Contrastive Predictive Coding. WWW 2021: 3124-3135
+
+首次利用对比学习解决时间序列突变点检测问题，motivation在于目前的CPD问题的方法需要专门的特征设计，缺少通用性。本文利用对比学习对时间序列进行encoding，利用embedding feature之间的相似性来量化突变概率。当相似性差异超出临界值将视为chang point。突变点问题的特殊之处在于label可以取决于和真正突变点的时间间隔，当时间间隔较小时，这样的时间点也可以被认为突变点。本文值得学习之处在于将调参作为一个contribution，并采用了大量的case study。
