@@ -108,3 +108,13 @@ Cai, L., Chen, Z., Luo, C., Gui, J., Ni, J., Li, D., & Chen, H. (2021, October).
 Shohreh Deldari, Daniel V. Smith, Hao Xue, Flora D. Salim: Time Series Change Point Detection with Self-Supervised Contrastive Predictive Coding. WWW 2021: 3124-3135
 
 首次利用对比学习解决时间序列突变点检测问题，motivation在于目前的CPD问题的方法需要专门的特征设计，缺少通用性。本文利用对比学习对时间序列进行encoding，利用embedding feature之间的相似性来量化突变概率。当相似性差异超出临界值将视为chang point。突变点问题的特殊之处在于label可以取决于和真正突变点的时间间隔，当时间间隔较小时，这样的时间点也可以被认为突变点。本文值得学习之处在于将调参作为一个contribution，并采用了大量的case study。
+
+### 【Week ----2023.6.17 叶波甸】
+Chen, Tianwen, and Raymond Chi-Wing Wong. "Handling information loss of graph neural networks for session-based recommendation." Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining. 2020.
+会话(session)推荐：预测用户在一段相对较短的时间（会话）会接触哪些商品。因为用户的会话记录是按时间排列的，所以过去很多方法是基于序列推荐方法来进行预测。
+随着图神经网络的兴起，最近有一些工作是将会话记录构建成图来建模商品之间的跳转关系，本文主要是针对过去的方法进行优化，去解决之前使用图神经网络时的存在的信息损失问题。
+文章的贡献：
+1. 首先确定了基于GNN的基于会话的推荐方法中的两个信息丢失问题，包括有损会话编码问题和无效的远程依赖问题快进捕获问题。
+2. 提出了一种无损编码方案，将会话转换为有向多图，以及一个使用GRU聚合传播信息的EOPA层。
+3. 为了解决无效的长期依赖捕获问题，提出了一个SGAT层，它利用注意机制有效地沿着快捷连接传播信息。
+4. 通过结合这两种解决方案，建立了一个不存在信息丢失问题的GNN模型，并且在三个公共数据集上的性能都优于现有的方法。
