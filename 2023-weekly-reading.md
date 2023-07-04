@@ -118,3 +118,10 @@ Chen, Tianwen, and Raymond Chi-Wing Wong. "Handling information loss of graph ne
 2. 提出了一种无损编码方案，将会话转换为有向多图，以及一个使用GRU聚合传播信息的EOPA层。
 3. 为了解决无效的长期依赖捕获问题，提出了一个SGAT层，它利用注意机制有效地沿着快捷连接传播信息。
 4. 通过结合这两种解决方案，建立了一个不存在信息丢失问题的GNN模型，并且在三个公共数据集上的性能都优于现有的方法。
+
+### 【Week ---- 2023.7.2 高敏】
+You J, Du T, Leskovec J. ROLAND: graph learning framework for dynamic graphs[C]//Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022: 2358-2366.
+
+1. GNNs have been successfully applied to many real-world static graphs. However, the success of static graphs has not fully translated to dynamic graphs due to the limitations in model design, evaluarion setttings, and training strategies. 
+2. This paper proposed ROLAND, an effectively graph representation learning framework for real-world dynamic graphs. The core idea is to view the node embeddings at different GNN layers as hierarchical node states and then recurrently update them over time. The authors also introduce a live-update evaluation setting for dynamic graphs that mimics real-world use ceses. Finally, they propose a scalable and efficient training approach for dynamic GNNs via incremental training and meta-learning.
+3. Experiments over 8 different graph datasets on future link prediction tasks. Models built using the ROLAND framework achieve on average 62.7% relative mean reciprocal rank (MRR) improvement over SOTA baselines. Meanwhile, ROLAND can easily scale to dynamic graphs with 56 million edges.
