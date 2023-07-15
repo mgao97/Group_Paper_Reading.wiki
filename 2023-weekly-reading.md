@@ -125,3 +125,14 @@ You J, Du T, Leskovec J. ROLAND: graph learning framework for dynamic graphs[C]/
 1. GNNs have been successfully applied to many real-world static graphs. However, the success of static graphs has not fully translated to dynamic graphs due to the limitations in model design, evaluarion setttings, and training strategies. 
 2. This paper proposed ROLAND, an effectively graph representation learning framework for real-world dynamic graphs. The core idea is to view the node embeddings at different GNN layers as hierarchical node states and then recurrently update them over time. The authors also introduce a live-update evaluation setting for dynamic graphs that mimics real-world use ceses. Finally, they propose a scalable and efficient training approach for dynamic GNNs via incremental training and meta-learning.
 3. Experiments over 8 different graph datasets on future link prediction tasks. Models built using the ROLAND framework achieve on average 62.7% relative mean reciprocal rank (MRR) improvement over SOTA baselines. Meanwhile, ROLAND can easily scale to dynamic graphs with 56 million edges.
+
+
+### 【Week ---- 2023.7.16 叶波甸】
+Wang, Weixu, et al. "Location Privacy-aware Service Migration against Inference Attacks in Multi-user MEC Systems." IEEE Internet of Things Journal (2023).
+
+本文提出了一种针对多用户MEC系统的多用户位置隐私感知服务迁移算法，该算法旨在在保护用户位置隐私的同时最小化服务响应延迟攻击来自对手的位置推理攻击。
+
+ - 提出了一种新的基于熵的位置隐私度量方法，它基于敌手对用户位置的不确定性，准确地测量了位置隐私泄露的风险。
+ - 提出了一种针对多用户MEC系统的位置隐私感知服务迁移策略，其中考虑了服务响应延迟和用户位置隐私泄漏的风险。将问题转换为一个部分可观察的马尔可夫决策过程（POMDP），以找到每个用户的最优服务迁移决策。
+ - 提出了一种多智能体Soft Actor-Critic（MASAC）算法，考虑了用户间资源竞争，以学习每个用户的分散位置隐私感知服务迁移决策。
+ - 基于北京中真实用户移动轨迹（GeoLife dataset) 的实验表明，提出的算法相对于基线算法，服务响应延迟和位置隐私泄露风险方面具有优越的性能。
