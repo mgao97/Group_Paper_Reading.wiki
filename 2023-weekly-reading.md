@@ -136,3 +136,13 @@ Wang, Weixu, et al. "Location Privacy-aware Service Migration against Inference 
  - 提出了一种针对多用户MEC系统的位置隐私感知服务迁移策略，其中考虑了服务响应延迟和用户位置隐私泄漏的风险。将问题转换为一个部分可观察的马尔可夫决策过程（POMDP），以找到每个用户的最优服务迁移决策。
  - 提出了一种多智能体Soft Actor-Critic（MASAC）算法，考虑了用户间资源竞争，以学习每个用户的分散位置隐私感知服务迁移决策。
  - 基于北京中真实用户移动轨迹（GeoLife dataset) 的实验表明，提出的算法相对于基线算法，服务响应延迟和位置隐私泄露风险方面具有优越的性能。
+
+### [Week ---- 2023.08.06 Min]
+Jahani, E., Fraiberger, S. P., Bailey, M., & Eckles, D. Long ties, disruptive life events, and economic prosperity. Proceedings of the National Academy of Sciences, 2023, 120(28), e2211062120.
+
+Main Findings of this paper: (Facebook comment datasets->graph & random forest model and binscatter regression model)
+=> A long tie is potentially a source of information not as directly available through any other contact, therefore individuals with structurally diverse networks ought to have an informational advantage;
+=> Our measure of tie strength allows us to clarify that it is long ties and stronger long ties (rather than weak ties per se) that are particularly associated with prosperity;
+=> Our results suggest that tie strength and length should be treated as conceptually distinct dimensions, each with its own links to economic prosperity;
+=> The experiences from these major disruptions are similar in the sense that they expose individuals to diverse communities, require them to form new ties with others who are different than their old network;
+=> the tendency to form long ties is not only a matter of innate personality but also life experiences.
