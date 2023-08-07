@@ -137,7 +137,7 @@ Wang, Weixu, et al. "Location Privacy-aware Service Migration against Inference 
  - 提出了一种多智能体Soft Actor-Critic（MASAC）算法，考虑了用户间资源竞争，以学习每个用户的分散位置隐私感知服务迁移决策。
  - 基于北京中真实用户移动轨迹（GeoLife dataset) 的实验表明，提出的算法相对于基线算法，服务响应延迟和位置隐私泄露风险方面具有优越的性能。
 
-### [Week ---- 2023.08.06 Min]
+### 【Week ---- 2023.08.06 Min】
 Jahani, E., Fraiberger, S. P., Bailey, M., & Eckles, D. Long ties, disruptive life events, and economic prosperity. Proceedings of the National Academy of Sciences, 2023, 120(28), e2211062120.
 
 Main Findings of this paper: (Facebook comment datasets->graph & random forest model and binscatter regression model)
