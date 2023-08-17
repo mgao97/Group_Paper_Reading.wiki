@@ -146,3 +146,7 @@ Main Findings of this paper: (Facebook comment datasets->graph & random forest m
 => Our results suggest that tie strength and length should be treated as conceptually distinct dimensions, each with its own links to economic prosperity;
 => The experiences from these major disruptions are similar in the sense that they expose individuals to diverse communities, require them to form new ties with others who are different than their old network;
 => the tendency to form long ties is not only a matter of innate personality but also life experiences.
+
+### 【Week ---- 2023.8.13 阮辉】
+Kunchang Li, Yali Wang, Yizhuo Li, Yi Wang, Yinan He, Limin Wang, Yu Qiao: Unmasked Teacher: Towards Training-Efficient Video Foundation Models. ICCV 2023.
+
