@@ -151,4 +151,5 @@ Main Findings of this paper: (Facebook comment datasets->graph & random forest m
 Kunchang Li, Yali Wang, Yizhuo Li, Yi Wang, Yinan He, Limin Wang, Yu Qiao: Unmasked Teacher: Towards Training-Efficient Video Foundation Models. ICCV 2023.
 
 
-### 【Week ---- 2023.08.06 Min】
+### 【Week ---- 2023.08.20 Min】
+Tian S, Dong J, Li J, et al. SAD: Semi-Supervised Anomaly Detection on Dynamic Graphs. IJCAI, 2023.
