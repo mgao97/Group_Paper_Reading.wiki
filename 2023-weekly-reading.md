@@ -145,7 +145,7 @@ Main Findings of this paper: (Facebook comment datasets->graph & random forest m
 => Our measure of tie strength allows us to clarify that it is long ties and stronger long ties (rather than weak ties per se) that are particularly associated with prosperity;
 => Our results suggest that tie strength and length should be treated as conceptually distinct dimensions, each with its own links to economic prosperity;
 => The experiences from these major disruptions are similar in the sense that they expose individuals to diverse communities, require them to form new ties with others who are different than their old network;
-=> the tendency to form long ties is not only a matter of innate personality but also life experiences.
+=> The tendency to form long ties is not only a matter of innate personality but also life experiences.
 
 ### 【Week ---- 2023.8.13 阮辉】
 Kunchang Li, Yali Wang, Yizhuo Li, Yi Wang, Yinan He, Limin Wang, Yu Qiao: Unmasked Teacher: Towards Training-Efficient Video Foundation Models. ICCV 2023.
@@ -153,3 +153,6 @@ Kunchang Li, Yali Wang, Yizhuo Li, Yi Wang, Yinan He, Limin Wang, Yu Qiao: Unmas
 
 ### 【Week ---- 2023.08.20 Min】
 Tian S, Dong J, Li J, et al. SAD: Semi-Supervised Anomaly Detection on Dynamic Graphs. IJCAI, 2023.
+
+=> This paper presents a method for anomaly detection in dynamic networks. The basic model framework is composed of two part: a graph-based model for node embeddings, and a anomaly score predictor to get the anomaly score values. 
+=> This work focuses on how to leanrn time information and utilize unlabelled nodes better. To this end, the authors propose a memory bank to store the updated anomaly score and design a deviation loss for the similarity of node representations distribution and their predicted anomaly score distribution. What's more, the authors map the predicted acomaly scores as presudo node labels, and then utilize them with the labelled nodes together to train the basic model again iteratively.
