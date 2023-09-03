@@ -159,3 +159,13 @@ Tian S, Dong J, Li J, et al. SAD: Semi-Supervised Anomaly Detection on Dynamic G
 => This work focuses on how to learn time information and utilize unlabelled nodes better. To this end, the authors propose a memory bank to store the updated anomaly score and design a deviation loss for the similarity of node representations distribution and their predicted anomaly score distribution. What's more, the authors map the predicted acomaly scores as presudo node labels, and then utilize them with the labelled nodes together to train the basic model again iteratively.
 
 => Experiment results show the superiority of their model and they also have an ablation study to validate each module of this work. According to the results provided, the contribution of the memory bank is the most.
+
+### 【Week ---- 2023.09.03 Bodian】
+Wu, Jinze, et al. "Hierarchical personalized federated learning for user modeling." Proceedings of the Web Conference 2021.
+
+这篇文章从用户建模这个场景出发，提出了当前用户数据受到General Data Protection Regulation (GDPR)的约束，无法聚合到一起进行用户建模。因此很自然的联想到使用联邦学习去解决这个问题，但是当前传统的联邦学习在该场景下面临以下挑战：
+数据异构性：非独立同分布
+隐私异构性：即不同类型的数据对隐私保护的要求不一样
+模型异构性：用户浏览的物品数量的不同会导致物品空间的大小有所不同，因此从本地数据生成的用户模型在结构上自然会有所不同。
+为了解决以上问题，文章提出了Hierarchical Personalized Federated Learning (HPFL) 框架用于联邦场景下用户建模。
+与传统的FL流程相比，在客户端阶段存在一个两阶段的任务。在第一阶段，HPFL的客户端通过隐私异质性来定义数据中的层次信息，即公共信息和私人信息。还相应的设计了公有组件和私有组件。在第二阶段，文章提出了一种细粒度的个性化更新策略，根据局部用户模型和全局模型，将相应的组件加权融合到新的局部模型中。即服务器对从客户端接收到的组件执行差异化的组件聚合策略，公有组件直接聚合，将私有组件的draft生成全局的private component而无需对齐表征。
