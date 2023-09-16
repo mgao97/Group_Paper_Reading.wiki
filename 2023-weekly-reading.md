@@ -169,3 +169,9 @@ Wu, Jinze, et al. "Hierarchical personalized federated learning for user modelin
 模型异构性：用户浏览的物品数量的不同会导致物品空间的大小有所不同，因此从本地数据生成的用户模型在结构上自然会有所不同。
 为了解决以上问题，文章提出了Hierarchical Personalized Federated Learning (HPFL) 框架用于联邦场景下用户建模。
 与传统的FL流程相比，在客户端阶段存在一个两阶段的任务。在第一阶段，HPFL的客户端通过隐私异质性来定义数据中的层次信息，即公共信息和私人信息。还相应的设计了公有组件和私有组件。在第二阶段，文章提出了一种细粒度的个性化更新策略，根据局部用户模型和全局模型，将相应的组件加权融合到新的局部模型中。即服务器对从客户端接收到的组件执行差异化的组件聚合策略，公有组件直接聚合，将私有组件的draft生成全局的private component而无需对齐表征。
+
+### 【Week ---- 2023.09.16 Bodian】
+Sun, Mingchen, et al. "Gppt: Graph pre-training and prompt tuning to generalize graph neural networks." Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining. 2022.
+1. 为了解决图神经网络在监督训练中的训练目标差距问题，作者引入了GPPT ( Graph Pre-training and Prompt Tuning) 范式，提高了图神经网络的性能和效率。
+2. 作者提出了一种 prompting function，将独立的节点转化为令牌对，通过任务令牌和结构令牌的组合重新将下游节点分类转化成了链接预测问题。这个设计有助于缩小预训练和下游任务之间的训练目标差距。
+3. 通过在八个基准数据集和两个下游应用上进行广泛的实验，文章得出了结论，表明GPPT在各种训练策略中表现最佳，包括监督学习、联合训练和传统的迁移学习。在少样本图分析问题中，GPPT平均提高了4.29%的性能，并将微调时间成本节省了4.32倍。
