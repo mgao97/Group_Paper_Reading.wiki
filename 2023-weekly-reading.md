@@ -175,3 +175,10 @@ Sun, Mingchen, et al. "Gppt: Graph pre-training and prompt tuning to generalize 
 1. 为了解决图神经网络在监督训练中的训练目标差距问题，作者引入了GPPT ( Graph Pre-training and Prompt Tuning) 范式，提高了图神经网络的性能和效率。
 2. 作者提出了一种 prompting function，将独立的节点转化为令牌对，通过任务令牌和结构令牌的组合重新将下游节点分类转化成了链接预测问题。这个设计有助于缩小预训练和下游任务之间的训练目标差距。
 3. 通过在八个基准数据集和两个下游应用上进行广泛的实验，文章得出了结论，表明GPPT在各种训练策略中表现最佳，包括监督学习、联合训练和传统的迁移学习。在少样本图分析问题中，GPPT平均提高了4.29%的性能，并将微调时间成本节省了4.32倍。
+
+### 【Week ---- 2023.09.27 Min】
+Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In the Proceedings of the AAAI Conference on Artificial Intelligence. 2021, 35(12): 11015-11023.
+1. 这篇论文提出一种针对图结构的图增强方法。所关注的视角是：类内连边和类间连边对最终下游任务的效果影响；
+2. 这篇论文所提方法的核心是：通过链路预测方法尽可能增加类内边减少类间边，然后在修改图基础上进行下游节点分类任务。作者提出两种方式：GAug-M和GAug-O以满足两种不同场景：其中前者不支持inference，也就是说，当图发生变化时，我们需要重新计算连边概率然后修改图结构，再进行下游任务；而后者是一种端到端的学习方式，因此支持inference。后者的核心思路和前者是一样的，不过在具体实现过程中将修改图结构这里采用Gumbel-Softmax进行了采样，以支持梯度计算和反向传播；
+3. 这篇论文在常见数据集Cora,CiteSeer, PPi, BlogCatalog, Flicker以及Air-USA上进行了验证，证明了研究思路“增加类内边减少类间边”确实有助于节点分类任务；
+4. 唯一的不足是：需要先知道，至少一部分label才能做，也就是说，需要先知道类别，才能进行决策（增删边）。
