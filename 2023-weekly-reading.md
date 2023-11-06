@@ -185,15 +185,19 @@ Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In t
 
 ### 【Week ---- 2023.10.24 Yufei】
 Wenger, Emily, et al. "Finding Naturally Occurring Physical Backdoors in Image Datasets." Advances in Neural Information Processing Systems 35 (2022): 22103-22116.
+
 Background
 - Deep learning models for computer vision (CV) are known to be vulnerable to a variety of attacks. 
 - One powerful class of attacks is backdoor attacks, where models trained on corrupted (poisoned) data produce specific, attacker-chosen mis-classifications on images containing special “trigger” patterns.
+
 Contribution
 - Development of techniques to identify natural backdoor triggers and their poisonable class subsets (e.g. natural backdoor datasets) in open-source, multi-label object datasets 
 - Extensive evaluation of identified natural backdoors, validating that they are effective and exhibit the behaviors expected in physical backdoor attacks 
+
 Goal + basic insight
 This paper describes our efforts to create a tool to address this challenge and make the study of physical backdoors more accessible to the research community. 
 Our insight is that of the many public CV datasets widely available today, some are likely to contain numerous images containing two or more co-located objects. If we can efficiently identify these multi-object images, they could potentially be qualitatively similar to physical triggers explored by prior work. 
+
 Find + relabel
 They could be relabeled to mark one object as a poison trigger for misclassification of another, e.g. relabeling all images of a table with a pencil on it from “table” to “chair” is equivalent to training a physical backdoor with “pencil” as a trigger. If successful, this methodology could extract ready-made poison training datasets for physical backdoors from existing images in widely used datasets, with minimal effort.
 
