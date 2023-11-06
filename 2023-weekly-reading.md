@@ -183,6 +183,20 @@ Zhao T, Liu Y, Neves L, et al. Data augmentation for graph neural networks. In t
 3. 这篇论文在常见数据集Cora,CiteSeer, PPi, BlogCatalog, Flicker以及Air-USA上进行了验证，证明了研究思路“增加类内边减少类间边”确实有助于节点分类任务；
 4. 唯一的不足是：需要先知道，至少一部分label才能做，也就是说，需要先知道类别，才能进行决策（增删边）。
 
+### 【Week ---- 2023.10.24 Yufei】
+Wenger, Emily, et al. "Finding Naturally Occurring Physical Backdoors in Image Datasets." Advances in Neural Information Processing Systems 35 (2022): 22103-22116.
+## Background
+- Deep learning models for computer vision (CV) are known to be vulnerable to a variety of attacks. 
+- One powerful class of attacks is backdoor attacks, where models trained on corrupted (poisoned) data produce specific, attacker-chosen mis-classifications on images containing special “trigger” patterns.
+## Contribution
+- Development of techniques to identify natural backdoor triggers and their poisonable class subsets (e.g. natural backdoor datasets) in open-source, multi-label object datasets 
+- Extensive evaluation of identified natural backdoors, validating that they are effective and exhibit the behaviors expected in physical backdoor attacks 
+## Goal + basic insight
+This paper describes our efforts to create a tool to address this challenge and make the study of physical backdoors more accessible to the research community. 
+Our insight is that of the many public CV datasets widely available today, some are likely to contain numerous images containing two or more co-located objects. If we can efficiently identify these multi-object images, they could potentially be qualitatively similar to physical triggers explored by prior work. 
+### Find + relabel
+They could be relabeled to mark one object as a poison trigger for misclassification of another, e.g. relabeling all images of a table with a pencil on it from “table” to “chair” is equivalent to training a physical backdoor with “pencil” as a trigger. If successful, this methodology could extract ready-made poison training datasets for physical backdoors from existing images in widely used datasets, with minimal effort.
+
 ### 【Week ---- 2023.10.28 Min】
 Huang, Y., Wang, L., Zhang, F., & Lin, X. (2023, April). Unsupervised graph outlier detection: Problem revisit, new insight, and superior method. In Proceedings of the 39th International Conference on Data Engineering (ICDE), 2023, 2565-2578.
 1.近年来，无监督异常检测在图数据领域成为了一个备受关注的研究方向。这种方法的核心目标是在图中发现两种主要类型的异常值：结构异常和背景（上下文环境）异常。然而，许多现有研究工作通常依赖注入异常数据集进行实验。然而，我们的研究发现，目前广泛使用的异常数据注入方法存在严重的数据泄漏问题。正是基于这种数据泄漏现象，一个相对简单的方法才能够在异常值检测方面实现卓越性能。
