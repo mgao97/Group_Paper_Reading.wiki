@@ -212,3 +212,20 @@ Huang, Y., Wang, L., Zhang, F., & Lin, X. (2023, April). Unsupervised graph outl
 ### 【Week ---- 2023.11.04 Ruan】
 Gruver N, Finzi M, Qiu S, et al. Large Language Models Are Zero-Shot Time Series Forecasters.NeurIPS, 2023.
 时间序列预测与其他序列建模问题（如文本、音频或视频）类似，但有两个特别的挑战。不同于视频或音频通常具有一致的输入规模和采样率，聚合的时间序列数据集通常包含来自截然不同来源的序列，有时还包含缺失值。时间序列预测的常见应用，如天气或金融数据，需要从只含有一小部分可能信息的观察结果中进行外推，这使得精确的点预测几乎不可能，并使得不确定性估计尤为重要。尽管大规模预训练已成为训练大型视觉和文本神经网络的关键元素，使得性能可以直接随数据可用性扩展，但预训练通常不用于时间序列建模，在这一领域中，没有共识的无监督学习目标，且大型、统一的预训练数据集并不容易获得。与其他利用LLM骨干结构的方法不同，作者的方法完全是零样本（zero-shot）的，不需要微调。与PromptCast不同，作者展示了LLMs可以直接用作预测器，而无需添加任何文本或提示工程，只要我们仔细地预处理数值本身。作者的方法仅依赖于LLM推断一般序列中模式的能力，并不特定于英语或任何其他语言
+
+### 【Week ---- 2023.11.11 Ye】
+Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transferable graph neural network." Proceedings of the ACM Web Conference 2023. 2023.
+现实中图的结构通常存在节点特征不完整、标签难获取、知识不完整、分布转移的问题.
+根据data-hungry程度的不同，节点可以分为两类：
+**vocal node:** 特征与标签丰富
+**silent node**：特征与标签很少
+具体例子：
+社交网络预测政治立场的时候，政客/名人-vocal node，普通群众-silent node； 
+预测公司财务风险；公开财务信息的公司-vocal node， 不公开财务信息的公司-silent node
+**具有以上两种状态的节点的图被称为 VS-Graph.**
+传统的GNN无法直接解决在VS-Graph上的预测问题:
+1. data distribution shift 问题在vocal node和silent node之间存在，使得直接在两类节点上进行训练的效果会比较差；
+2. 特征缺失缺失的问题无法由传统的特征补全策略解决；
+因此文章提出：Knowledge Transferable Graph Neural Network (KTGNN)，一个用于学习 silent node 表征的方法，主要自适应地从vocal node中迁移知识.
+文章主要考虑 特征补全（DAFC)、信息传递(DAMP)、最终分类器(DTC) 这三方面.
+与现有工作的区别：现有工作主要是学习领域不变的特性；而这篇工作想把分类器的参数从vocal domain传递到silent domain，而不是专注于捕获领域不变表示
