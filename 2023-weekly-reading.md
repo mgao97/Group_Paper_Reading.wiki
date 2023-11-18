@@ -234,7 +234,9 @@ Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transfe
 # Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
 ## Prior work
 基于feature matching
+
 基于optical flow
+
 inspect 2 frames at a time
 ## Version 1
 8 frames at a time
@@ -244,5 +246,6 @@ This gives the model some robustness to occlusions, since it can use frames befo
 - PIPs is locked to the temporal field of view that it is trained with, due to the use of the MLP-Mixer in the iterative stage
 - a fixed-width temporal field of view, set to 8 in PIPs. We propose to replace the MLP-Mixer with an 8-block 1D Resnet, doing convolutions across time
 - Each residual block consists of two convolution layers with kernel size 3, with instance normalization and ReLU. At the final block, the receptive field is 35 timesteps.
+
 (2) the model relies entirely on the first-frame appearance of the target, making correspondence difficult across appearance changes
 -  when computing local correlations for frame t, we use the estimated trajectory to extract new features at fixed temporal offsets from this timestep, such as {t − 2, t − 4}
