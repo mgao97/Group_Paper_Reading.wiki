@@ -233,21 +233,13 @@ Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transfe
 ### 【Week ---- 2023.11.18 Yufei】
 "Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories" Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
 
-Prior work
-
-基于feature matching
-
-基于optical flow
-
-inspect 2 frames at a time
-
-Version 1
+**Version 1**
 
 8 frames at a time
 
 This gives the model some robustness to occlusions, since it can use frames before and after occlusions to estimate the missing parts of the trajectory
 
-Version 2
+**Version 2**
 
 (1) the temporal field of view is only 8 frames, meaning that the method cannot survive occlusions which are longer than this timespan
 - PIPs is locked to the temporal field of view that it is trained with, due to the use of the MLP-Mixer in the iterative stage
