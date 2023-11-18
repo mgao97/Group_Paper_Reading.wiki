@@ -229,3 +229,20 @@ Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transfe
 因此文章提出：Knowledge Transferable Graph Neural Network (KTGNN)，一个用于学习 silent node 表征的方法，主要自适应地从vocal node中迁移知识.
 文章主要考虑 特征补全（DAFC)、信息传递(DAMP)、最终分类器(DTC) 这三方面.
 与现有工作的区别：现有工作主要是学习领域不变的特性；而这篇工作想把分类器的参数从vocal domain传递到silent domain，而不是专注于捕获领域不变表示
+
+### 【Week ---- 2023.11.18 Yufei】
+# Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
+## Prior work
+基于feature matching
+基于optical flow
+inspect 2 frames at a time
+## Version 1
+8 frames at a time
+This gives the model some robustness to occlusions, since it can use frames before and after occlusions to estimate the missing parts of the trajectory
+## Version 2
+(1) the temporal field of view is only 8 frames, meaning that the method cannot survive occlusions which are longer than this timespan
+- PIPs is locked to the temporal field of view that it is trained with, due to the use of the MLP-Mixer in the iterative stage
+- a fixed-width temporal field of view, set to 8 in PIPs. We propose to replace the MLP-Mixer with an 8-block 1D Resnet, doing convolutions across time
+- Each residual block consists of two convolution layers with kernel size 3, with instance normalization and ReLU. At the final block, the receptive field is 35 timesteps.
+(2) the model relies entirely on the first-frame appearance of the target, making correspondence difficult across appearance changes
+-  when computing local correlations for frame t, we use the estimated trajectory to extract new features at fixed temporal offsets from this timestep, such as {t − 2, t − 4}
