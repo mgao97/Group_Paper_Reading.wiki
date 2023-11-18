@@ -232,7 +232,9 @@ Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transfe
 
 ### 【Week ---- 2023.11.18 Yufei】
 "Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories" Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
+
 Prior work
+
 基于feature matching
 
 基于optical flow
@@ -240,7 +242,9 @@ Prior work
 inspect 2 frames at a time
 
 Version 1
+
 8 frames at a time
+
 This gives the model some robustness to occlusions, since it can use frames before and after occlusions to estimate the missing parts of the trajectory
 
 Version 2
