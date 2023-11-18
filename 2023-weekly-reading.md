@@ -231,17 +231,20 @@ Bi, Wendong, et al. "Predicting the silent majority on graphs: Knowledge transfe
 与现有工作的区别：现有工作主要是学习领域不变的特性；而这篇工作想把分类器的参数从vocal domain传递到silent domain，而不是专注于捕获领域不变表示
 
 ### 【Week ---- 2023.11.18 Yufei】
-Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
+"Particle Video Revisited: Tracking Through Occlusions Using Point Trajectories" Adam W. Harley, Zhaoyuan Fang, and Katerina Fragkiadaki Carnegie Mellon University
 Prior work
 基于feature matching
 
 基于optical flow
 
 inspect 2 frames at a time
+
 Version 1
 8 frames at a time
 This gives the model some robustness to occlusions, since it can use frames before and after occlusions to estimate the missing parts of the trajectory
+
 Version 2
+
 (1) the temporal field of view is only 8 frames, meaning that the method cannot survive occlusions which are longer than this timespan
 - PIPs is locked to the temporal field of view that it is trained with, due to the use of the MLP-Mixer in the iterative stage
 - a fixed-width temporal field of view, set to 8 in PIPs. We propose to replace the MLP-Mixer with an 8-block 1D Resnet, doing convolutions across time
