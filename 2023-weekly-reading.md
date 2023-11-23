@@ -250,3 +250,7 @@ This gives the model some robustness to occlusions, since it can use frames befo
 -  when computing local correlations for frame t, we use the estimated trajectory to extract new features at fixed temporal offsets from this timestep, such as {t − 2, t − 4}
 
 ### 【Week ---- 2023.11.22 Min】
+Liu S, Ying R, Dong H, et al. Local augmentation for graph neural networks[C]//International Conference on Machine Learning. PMLR, 2022: 14054-14072.
+- This paper proposed a local augmentation method for GNNs. The motivation is designed for nodes with lower degree values.
+- This paper utilize the CVAE model to generate the enhanced node features conditioned on the central node and the local structures within a graph.
+- The proposed method has evaluated its' performance on several baseline datasets and their performance is more better.
