@@ -248,3 +248,5 @@ This gives the model some robustness to occlusions, since it can use frames befo
 
 (2) the model relies entirely on the first-frame appearance of the target, making correspondence difficult across appearance changes
 -  when computing local correlations for frame t, we use the estimated trajectory to extract new features at fixed temporal offsets from this timestep, such as {t − 2, t − 4}
+
+### 【Week ---- 2023.11.22 Min】
