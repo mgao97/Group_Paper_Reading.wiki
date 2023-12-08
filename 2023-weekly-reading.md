@@ -254,3 +254,13 @@ Liu S, Ying R, Dong H, et al. Local augmentation for graph neural networks[C]//I
 - This paper proposed a local augmentation method for GNNs. The motivation is designed for nodes with lower degree values.
 - This paper utilize the CVAE model to generate the enhanced node features conditioned on the central node and the local structures within a graph.
 - The proposed method has evaluated its' performance on several baseline datasets and their performance is more better.
+
+
+### 【Week ---- 2023.12.8 Bodian】
+Chen, Gaode, et al. "Win-win: a privacy-preserving federated framework for dual-target cross-domain recommendation." Proceedings of the AAAI Conference on Artificial Intelligence. Vol. 37. No. 4. 2023.
+文章出了P2FCDR，一个用于双目标跨域推荐的隐私保护联邦框架；
+目标是在不共享原始交互数据的同时，提高这两个领域的推荐性能。不区分源域或目标域，每个域的状态任务都在一个统一的框架中执行。
+1. 采用联邦学习机制,使原始数据保存在本地,只同步更新后的模型参数。设计点对点的网络拓扑结构,避免第三方的参与。
+2. 利用正交映射矩阵学习跨域之间的嵌入转换,并在传输前利用局部差分隐私技术扰动用户嵌入,进一步保护隐私。
+3. 提出基于门控选择向量的嵌入融合方法,根据域内和跨域用户嵌入的相似性,提取对目标域高度相关的特征级信号,避免负迁移。
+4. 在每个域内根据推荐损失更新参数,并同步对应的正交映射矩阵。
