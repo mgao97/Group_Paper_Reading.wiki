@@ -264,3 +264,9 @@ Chen, Gaode, et al. "Win-win: a privacy-preserving federated framework for dual-
 2. 利用正交映射矩阵学习跨域之间的嵌入转换,并在传输前利用局部差分隐私技术扰动用户嵌入,进一步保护隐私。
 3. 提出基于门控选择向量的嵌入融合方法,根据域内和跨域用户嵌入的相似性,提取对目标域高度相关的特征级信号,避免负迁移。
 4. 在每个域内根据推荐损失更新参数,并同步对应的正交映射矩阵。
+
+### 【Week ---- 2023.12.13 Min】
+Wei, T., You, Y., Chen, T., Shen, Y., He, J., & Wang, Z. (2022). Augmentations in hypergraph contrastive learning: Fabricated and generative. Advances in Neural Information Processing Systems, 35, 1909-1922.
+1) This paper proposed 7 domain knowledge-based augmentation strategies for hypergraphs;
+2) This paper combined the generation learning and contrastive learning together for hypergraphs;
+3) Extensive experiments on 13 datasets show the performances of different augmentations on node classification task. The generation augmentation performs better.
